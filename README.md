@@ -4,4 +4,4 @@ Personal site of Yusuf Al-Qardhawi (Awi). A single static page: `index.html`, wi
 
 Edit the text straight in `index.html`. Each section has its own small `<style>` block right above it.
 
-Each experience and education card has an animated drawing and a short animated story. Both are drawn in code in `assets/stories.js`: edit the captions and scenes there.
+Each experience and education card has an animated phone or laptop mockup and a short animated story. They are built in code in `assets/stories.js` (scenes and captions) and `assets/stories.css` (devices and motion).

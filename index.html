@@ -4,13 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Awi · Enterprise architect &amp; artist | Yusuf Al-Qardhawi</title>
-<meta name="claude:search" content="A personal CV and portfolio site for an enterprise architect who is also an artist. Visitors read a short intro, then experience and education timelines with plain summaries of each role and school, each card with an animated line drawing that opens a short animated story with captions, skills, and a compact projects grid. A stack of iridescent 3D slices floats behind the page and reshapes as you scroll, and the background blurs after the first screen. Light grey page with wide techno type, fixed corner links and glass cards, in the style of designer portfolio sites with WebGL objects.">
+<meta name="claude:search" content="A personal CV and portfolio site for an enterprise architect who is also an artist. Visitors read a short intro, then experience and education timelines with plain summaries of each role and school, each card with an animated phone or laptop mockup that opens a short animated story with captions, skills, and a compact projects grid. A stack of iridescent 3D slices floats behind the page and reshapes as you scroll, and the background blurs after the first screen. Light grey page with wide techno type, fixed corner links and glass cards, in the style of designer portfolio sites with WebGL objects.">
 <meta name="description" content="Yusuf Al-Qardhawi (Awi): enterprise architect at Kiple, Green Packet, and an artist and multimedia designer since 2018.">
 <meta name="theme-color" content="#F2F2F2">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
 <link rel="manifest" href="assets/favicons/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/stories.css">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Space+Grotesk:wght@400;500;600&family=Space+Mono&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
 <style>
 /* Plan: a lab-grey page with an iridescent sliced object that reshapes per section (orb → tower → vase → dissected). Wide techno type, fixed corner chrome, glass panels. Blue = structure, red seal = the artist's mark. */
@@ -411,33 +412,11 @@ main>section{position:relative;z-index:2}
 .k-tech{--sbg:#3550E8;--acc:#FFE27A}.k-art{--sbg:#C8352A;--acc:#FFE27A}.k-edu{--sbg:#2A2F48;--acc:#86E3C7}
 .cv,.player__stage{background-color:var(--sbg);background-image:linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);background-size:40px 40px}
 .cv{position:relative;display:block;width:100%;aspect-ratio:2/1;border:0;padding:0;margin:0 0 1.1rem;border-radius:14px;overflow:hidden;cursor:pointer}
-.cv .sc{transition:transform .5s cubic-bezier(.3,.7,.3,1)}
-.cv:hover .sc{transform:scale(1.03)}
 .cv__play{position:absolute;left:.8rem;bottom:.8rem;display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.94);color:var(--ink);border-radius:999px;padding:.45rem .85rem .45rem .7rem;transition:background .2s,color .2s}
 .cv__play svg{width:11px;height:11px}
 .cv__play span{opacity:.6}
 .cv:hover .cv__play,.cv:focus-visible .cv__play{background:var(--ink);color:#fff}
 @media (max-width:520px){.cv{aspect-ratio:16/9}.cv__play{left:.5rem;bottom:.5rem;padding:.3rem .6rem;font-size:.7rem}}
-.sc{display:block;width:100%;height:100%}
-.sc .d{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;animation:scDraw 1s cubic-bezier(.6,0,.3,1) var(--t,0s) forwards}
-.sc .d.acc{stroke:var(--acc)}.sc .d.bad{stroke:#FFB3A8}.sc .d.thick{stroke-width:16}
-.sc .d.dashy{stroke-dasharray:.012 .012;stroke-dashoffset:0;opacity:0;animation:scFade .8s ease var(--t,0s) forwards}
-.sc .d.pulse{animation:scDraw 1s cubic-bezier(.6,0,.3,1) var(--t,0s) forwards,scBeat 1.1s ease-in-out calc(var(--t,0s) + 1s) infinite}
-.sc .p{opacity:0;transform-box:fill-box;transform-origin:center;animation:scPop .55s cubic-bezier(.3,1.4,.5,1) var(--t,0s) forwards}
-.sc .p.blink{animation:scPop .5s ease var(--t,0s) forwards,scBlink 1s steps(2,jump-none) calc(var(--t,0s) + .5s) infinite}
-.sc .f{opacity:0;animation:scFade .6s ease var(--t,0s) forwards}
-.sc .g{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:scGrow .8s cubic-bezier(.3,1.25,.5,1) var(--t,0s) forwards}
-.sc .fill{fill:#fff;stroke:none}.sc .fill.acc{fill:var(--acc)}.sc .fill.bad{fill:#FF6B5B}.sc .fill-bg{fill:var(--sbg)}.sc .fill-acc{fill:var(--acc)}
-.sc text{fill:#fff;font-family:"Space Mono",monospace;letter-spacing:.04em}
-.sc text.acc{fill:var(--acc)}.sc text.big{font-family:"Unbounded",sans-serif;font-weight:800;letter-spacing:0}.sc text.jp{font-family:"Zen Old Mincho",serif;font-weight:900;letter-spacing:.08em}.sc text.ink{fill:var(--sbg)}
-.sc .fl{fill:var(--acc)}.sc .mask-mini{fill:#fff}
-.sc g.pulse{transform-box:fill-box;transform-origin:center;animation:scThrob 1.2s ease-in-out infinite}
-.sc g.twinkle{transform-box:fill-box;transform-origin:center;animation:scTw 2.6s ease-in-out infinite}.sc g.late{animation-delay:1.3s}
-.sc .rain{stroke:rgba(255,255,255,.45);stroke-width:2;stroke-linecap:round;animation:scRain 1.1s linear infinite}
-.cv .sc:not(.live) *,.player__stage.paused .sc *{animation-play-state:paused!important}
-@keyframes scDraw{to{stroke-dashoffset:0}}@keyframes scFade{to{opacity:1}}@keyframes scPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}@keyframes scGrow{to{transform:none}}
-@keyframes scBeat{50%{opacity:.25}}@keyframes scBlink{50%{opacity:0}}@keyframes scThrob{50%{transform:scale(1.08)}}@keyframes scTw{50%{transform:rotate(18deg) scale(.85)}}@keyframes scRain{to{transform:translate(-12px,60px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.sc .d{stroke-dashoffset:0}.sc .d.dashy,.sc .p,.sc .f{opacity:1}.sc .g{transform:none}.sc .fl{display:none}}
 html.noscroll{overflow:hidden}
 .player{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:clamp(.5rem,3vw,2rem);background:rgba(20,22,32,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;transition:opacity .25s}
 .player[hidden]{display:none}.player.open{opacity:1}
