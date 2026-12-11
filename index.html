@@ -3,404 +3,496 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yusuf Al-Qardhawi (Awi) — Enterprise architect and artist</title>
-<meta name="claude:search" content="A personal portfolio site for an enterprise architect who is also an artist and designer. Visitors see fintech work figures, an architect and artist split, a career timeline drawn as a transit line, projects, competitions, skills and contact links. Cool grey page with a cobalt blueprint panel, a white brush-painted ensō circle and a red Japanese name seal.">
-<meta name="description" content="Yusuf Al-Qardhawi (Awi): enterprise architect at Kiple, Green Packet, and a multimedia designer since 2018. I bring art and design into fintech systems.">
-<meta name="theme-color" content="#1F3FD1">
+<title>Awi · Enterprise architect &amp; artist | Yusuf Al-Qardhawi</title>
+<meta name="claude:search" content="A personal portfolio site for an enterprise architect who is also an artist. A stack of iridescent 3D slices floats behind the page and reshapes as visitors scroll: an orb, a twisting tower, a sculpted vase, then a pulled-apart model. Light grey page with wide techno type, fixed corner links, holographic glows, glass cards, large project cards, a profile and a three-step way of working. In the style of studio and designer portfolio sites with WebGL hero objects.">
+<meta name="description" content="Yusuf Al-Qardhawi (Awi): enterprise architect at Kiple, Green Packet, and an artist and multimedia designer since 2018.">
+<meta name="theme-color" content="#F2F2F2">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
 <link rel="manifest" href="assets/favicons/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Space+Grotesk:wght@400;500;600&family=Space+Mono&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
 <style>
-/* Plan: an architect's blueprint with an artist's brushstroke painted over it. Blue = structure and tech, red = art. One moment: the ensō drawing itself in the hero. */
-:root{--paper:#F1F2F5;--surface:#FFFFFF;--ink:#141A2E;--muted:#596178;--rule:#D5DAE3;--blue:#1F3FD1;--red:#C8352A;--on-blue:#FFFFFF;--jp:"Zen Old Mincho",serif;--sans:"Schibsted Grotesk",system-ui,sans-serif;--wrap:min(1160px,100% - 2.5rem)}
-@media (prefers-color-scheme:dark){:root{--paper:#0E1428;--surface:#151D38;--ink:#E9ECF4;--muted:#9AA3BB;--rule:#263257;--blue:#5576FF;--red:#E5574B}}
-*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit}img{max-width:100%;height:auto;display:block}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.wrap{width:var(--wrap);margin-inline:auto}
-h2{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.05;letter-spacing:-.025em;font-weight:900;margin:0 0 .45em}
-.sec{padding:clamp(4rem,8vw,6.5rem) 0}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.plate__enso path{stroke-dashoffset:0!important}}
+/* Plan: a lab-grey page with an iridescent sliced object that reshapes per section (orb → tower → vase → dissected). Wide techno type, fixed corner chrome, glass panels. Blue = structure, red seal = the artist's mark. */
+:root{color-scheme:light;--bg:#F2F2F2;--ink:#303032;--muted:#626267;--line:#BDBDC2;--blue:#3550E8;--red:#C8352A;--glass:rgba(255,255,255,.55);--wide:"Unbounded",sans-serif;--sans:"Space Grotesk",system-ui,sans-serif;--mono:"Space Mono",monospace;--jp:"Zen Old Mincho",serif;--pad:clamp(1.1rem,3vw,2rem)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 1.05rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+.lab{font:400 .78rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.85);border-radius:20px}
+main>section{position:relative;z-index:2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.mark{font-weight:900;font-size:1.25rem;text-decoration:none;display:flex;align-items:center;gap:.6rem}
-.mark span{display:grid;place-items:center;width:26px;height:26px;border-radius:5px;background:var(--red);color:#fff;font:900 .8rem/1 var(--jp)}
-.top nav{display:flex;gap:1.6rem}
-.top nav a{text-decoration:none;font-weight:500;color:var(--muted)}
-.top nav a:hover{color:var(--ink)}
-@media (max-width:680px){.top nav{gap:1rem;font-size:.95rem}.top nav .hide-sm{display:none}}
+.aura{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aura i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75}
+.aura i:nth-child(1){width:46vmax;height:46vmax;left:30%;top:20%;background:#FBD3EC}
+.aura i:nth-child(2){width:38vmax;height:38vmax;left:42%;top:38%;background:#E2FAD0}
+.aura i:nth-child(3){width:30vmax;height:30vmax;left:20%;top:45%;background:#FFF2B8}
+.aura i:nth-child(4){width:34vmax;height:34vmax;left:55%;top:5%;background:#D5DEFF}
+#stage{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
 </style>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="#home"><span lang="ja" aria-hidden="true">ア</span>Awi</a>
-    <nav aria-label="Main">
-      <a href="#two-sides">About</a>
-      <a href="#journey" class="hide-sm">Journey</a>
-      <a href="#work">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<style>
+.chrome{position:fixed;inset:0 0 auto;z-index:20;padding:1.2rem var(--pad) 0;background:rgba(242,242,242,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.chrome__bar{display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:800 1.35rem/1 var(--wide);letter-spacing:.02em}
+.logo span{display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--red);color:#fff;font:900 .9rem/1 var(--jp);box-shadow:inset 0 0 0 2px rgba(255,255,255,.85),inset 0 0 0 3.5px var(--red)}
+.menu-btn{display:flex;align-items:center;gap:.8rem;background:none;border:0;border-bottom:2px dotted var(--ink);padding:.2rem 0 .45rem;cursor:pointer}
+.menu-btn svg{width:18px;height:18px;transition:transform .35s}
+.menu-btn[aria-expanded="true"] svg{transform:rotate(45deg)}
+.menu{position:absolute;right:var(--pad);top:calc(100% + .6rem);width:min(420px,calc(100vw - 2*var(--pad)));padding:.6rem;display:none}
+.menu.open{display:block}
+.menu a{display:grid;grid-template-columns:2.4rem 1fr auto;align-items:baseline;gap:.4rem;padding:.75rem .8rem;border-radius:12px;text-decoration:none}
+.menu a:hover{background:rgba(255,255,255,.7)}
+.menu b{font-weight:500;font-size:1.05rem}
+.menu small{color:var(--muted)}
+.corner{position:fixed;bottom:1.1rem;z-index:20;display:flex;align-items:center;gap:.55rem;text-decoration:none;border-bottom:2px dotted var(--ink);padding-bottom:.4rem;font-weight:700}
+.corner svg{width:14px;height:14px}
+.corner--l{left:var(--pad)}.corner--r{right:var(--pad)}
+</style>
+<header class="chrome">
+  <div class="chrome__bar">
+    <a class="logo" href="#home" aria-label="Awi, back to top"><span lang="ja" aria-hidden="true">ア</span>AWI</a>
+    <button class="menu-btn lab" id="menuBtn" aria-expanded="false" aria-controls="menu">Projects [06]
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1v16M1 9h16" stroke="currentColor" stroke-width="2.2"/></svg></button>
   </div>
+  <nav class="menu glass" id="menu" aria-label="Projects">
+    <a href="#p1"><span class="lab">01</span><b>Kiplework</b><small class="lab">Product</small></a>
+    <a href="#p2"><span class="lab">02</span><b>FlowHub</b><small class="lab">AI</small></a>
+    <a href="#p3"><span class="lab">03</span><b>Design work</b><small class="lab">Art</small></a>
+    <a href="#p4"><span class="lab">04</span><b>Uni Awi</b><small class="lab">Book</small></a>
+    <a href="#p5"><span class="lab">05</span><b>Indoor navigation</b><small class="lab">Web</small></a>
+    <a href="#p6"><span class="lab">06</span><b>Tomato leaf classifier</b><small class="lab">ML</small></a>
+  </nav>
 </header>
+<a class="corner corner--l lab" href="#profile">Profile <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12 12 2M4 2h8v8" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
+<a class="corner corner--r lab" href="#contact">Contact <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12 12 2M4 2h8v8" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
 
 <main>
 <style>
-.hero{padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(3rem,6vw,5rem)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,4vw,4rem);align-items:center}
-.kana{font-family:var(--jp);font-weight:700;color:var(--red);font-size:1.05rem;letter-spacing:.18em;margin:0 0 1.1rem}
-.hero h1{white-space:nowrap;font-size:clamp(2.6rem,min(8.4vw,11.5vw),6.1rem);line-height:.9;letter-spacing:-.045em;font-weight:900;margin:0 0 1.4rem}
-.hero__role{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.25;font-weight:500;margin:0 0 1.3rem;max-width:22ch}
-.hero__lede{max-width:33rem;font-size:1.13rem;color:var(--muted);margin:0 0 2rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-flex;align-items:center;padding:.85rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:background .2s,color .2s,border-color .2s}
-.btn--solid{background:var(--ink);color:var(--paper)}
-.btn--solid:hover{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
-.btn:not(.btn--solid):hover{background:var(--ink);color:var(--paper)}
-.plate{position:relative;margin:0;aspect-ratio:4/5;border-radius:6px;overflow:hidden;color:#fff;background-color:#1F3FD1;
-  background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
-  background-size:80px 80px,80px 80px,16px 16px,16px 16px;background-position:-1px -1px}
-.plate__enso{position:absolute;left:8%;top:3%;width:84%;overflow:visible}
-.plate__enso path{fill:none;stroke:#fff;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:paint 2.2s cubic-bezier(.55,.05,.25,1) .3s forwards}
-.plate__enso .heavy{animation-duration:.9s}
-.plate__enso .dry{stroke-width:4;opacity:.55;animation-delay:.42s}
-@keyframes paint{to{stroke-dashoffset:0}}
-.plate img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:84%}
-.plate__note{position:absolute;left:1.1rem;top:1rem;font-size:.82rem;line-height:1.35;opacity:.88}
-.plate__scale{position:absolute;left:1.1rem;bottom:1rem;font-size:.78rem;display:flex;align-items:center;gap:.5rem;background:rgba(20,26,46,.45);padding:.25rem .5rem;border-radius:4px}
-.plate__scale i{display:block;width:64px;height:6px;border:1.5px solid #fff;border-top:0}
-.seal{position:absolute;right:1rem;bottom:1rem;width:58px;padding:.5rem 0;background:var(--red);border-radius:6px;color:#fff;font:900 1.15rem/1.12 var(--jp);writing-mode:vertical-rl;text-orientation:upright;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.85),inset 0 0 0 5px var(--red);transform:rotate(-4deg)}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.plate{max-width:420px;width:100%;justify-self:center}}
+.hero{min-height:100vh;padding:clamp(8rem,18vh,11rem) var(--pad) 6rem}
+.hero h1{font:400 clamp(2.1rem,5.2vw,4.4rem)/1.12 var(--sans);letter-spacing:-.02em;margin:0;max-width:20ch}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero__tags{color:var(--blue);margin:2.2rem 0 0;text-align:right}
+.hero__tags span{opacity:.5;margin:0 .5rem}
+.hero__tags{}@media (max-width:600px){.hero__tags{text-align:left}}
+.hero__kana{font:700 1rem/1 var(--jp);letter-spacing:.2em;color:var(--red);margin:0 0 1.6rem}
 </style>
-<section class="hero" id="home">
-  <div class="wrap">
-    <div>
-      <p class="kana" lang="ja">ユスフ・アル＝カルダウィ</p>
-      <h1>Yusuf<br>Al&#8209;Qardhawi</h1>
-      <p class="hero__role">Enterprise architect by trade. Artist at heart.</p>
-      <p class="hero__lede">I design fintech products at Kiple, from e-wallets to payment gateways. I've been drawing and designing for even longer, and I bring that eye into every system I build. Most people call me Awi.</p>
-      <div class="btns">
-        <a class="btn btn--solid" href="assets/pdf/CV.pdf" download="Yusuf_Al-Qardhawi_CV.pdf">Download my CV</a>
-        <a class="btn" href="#two-sides">See how I work</a>
-      </div>
-    </div>
-    <figure class="plate">
-      <svg class="plate__enso" viewBox="0 0 400 400" aria-hidden="true">
-        <defs><filter id="brush" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></defs>
-        <g filter="url(#brush)" transform="rotate(150 200 200)">
-          <path pathLength="1" stroke-width="20" d="M118 318 C52 266 50 148 120 92 C190 36 300 52 340 132 C378 210 334 306 248 334 C206 347 172 342 150 330"/>
-          <path class="dry" pathLength="1" d="M130 300 C76 254 74 158 134 110 C198 60 290 74 322 140"/>
-          <path class="heavy" pathLength="1" stroke-width="30" d="M118 318 C52 266 50 148 120 92"/>
-        </g>
+<section class="hero" id="home" data-shape="0">
+  <p class="hero__kana" lang="ja">ユスフ・アル＝カルダウィ</p>
+  <h1>Architect the system, <em>then make it beautiful</em>.</h1>
+  <p class="hero__tags lab">Enterprise architecture<span>|</span>Product<span>|</span>Design<span>|</span>Art</p>
+</section>
+
+<style>
+.intro{min-height:120vh;padding:16vh var(--pad) 10vh;text-align:center}
+.rule{display:flex;align-items:center;justify-content:center;gap:.8rem;color:var(--muted);margin-bottom:2rem}
+.rule i{width:min(160px,30vw);height:1px;background:var(--line)}
+.intro h2{font:400 clamp(1.9rem,4vw,3rem)/1.15 var(--sans);letter-spacing:-.01em;margin:0 0 1.6rem}
+.intro p{max-width:40rem;margin:0 auto 1.1rem;font-size:1.12rem}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);max-width:960px;margin:3rem auto 0;text-align:left;padding:.4rem}
+.figs div{padding:1.1rem 1.2rem}
+.figs div+div{border-left:1px solid rgba(48,48,50,.15)}
+.figs dt{font:600 clamp(1.4rem,2.6vw,2rem)/1 var(--wide);letter-spacing:-.02em}
+.figs dd{margin:.5rem 0 0;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){.figs{grid-template-columns:1fr 1fr}.figs div:nth-child(3){border-left:0}}
+</style>
+<section class="intro" data-shape="1">
+  <div class="rule" aria-hidden="true">+<i></i>+</div>
+  <h2>From blueprint to brushstroke</h2>
+  <p>I start with structure: what the business needs, how the pieces connect, and what has to stay reliable when real money moves through it.</p>
+  <p>Then the artist in me takes over. I've designed posters, videos and books since 2018, and that's what makes a product feel right instead of just working. At Kiple, part of Green Packet, I get to do both.</p>
+  <dl class="figs glass" aria-label="The fintech platforms I work on at Kiple">
+    <div><dt>12,000+</dt><dd>merchants on the platforms I support</dd></div>
+    <div><dt>350,000</dt><dd>users on those apps</dd></div>
+    <div><dt>RM50M+</dt><dd>in transactions every month</dd></div>
+    <div><dt>RM10M+</dt><dd>in tenders I've led and supported</dd></div>
+  </dl>
+</section>
+
+<style>
+.marquee{height:230vh;position:relative;z-index:0!important}
+.marquee__pin{position:sticky;top:0;height:100vh;display:grid;align-items:center;overflow:hidden}
+.marquee__word{font:800 clamp(5rem,19vw,17rem)/1 var(--wide);letter-spacing:-.02em;white-space:nowrap;margin:0;will-change:transform;transform:translateX(30vw)}
+.idcard{position:absolute;left:var(--pad);bottom:12vh;width:min(380px,calc(100vw - 2*var(--pad)));padding:1.6rem 1.4rem 1rem;text-align:center;z-index:3}
+.idcard img{width:96px;height:96px;border-radius:50%;margin:0 auto 1rem;object-fit:cover;box-shadow:0 0 0 4px #fff}
+.idcard h3{font:500 1.35rem/1.25 var(--sans);margin:0}
+.idcard p{margin:.4rem 0 1rem;color:var(--muted);font-size:.95rem}
+.idcard footer{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:space-between;align-items:center;border-top:1px solid rgba(48,48,50,.15);padding-top:.8rem;font-size:.85rem}
+.idcard footer a{text-decoration:none;border-bottom:2px dotted var(--ink);padding-bottom:.2rem;white-space:nowrap}
+@media (max-width:760px){.idcard{left:50%;transform:translateX(-50%);bottom:9vh}}
+</style>
+<section class="marquee" data-shape="2" aria-labelledby="projects-word">
+  <div class="marquee__pin">
+    <h2 class="marquee__word" id="projects-word">PROJECTS</h2>
+    <article class="idcard glass">
+      <img src="assets/img/awi-face.webp" alt="Portrait of Awi in a grey suit" width="360" height="360">
+      <h3>Yusuf Al-Qardhawi</h3>
+      <p>Enterprise architect at Kiple<br>Artist and multimedia designer</p>
+      <footer><span>Malaysia · English, Malay, <span lang="ja">日本語</span></span><a class="lab" href="#profile">See profile ↗</a></footer>
+    </article>
+  </div>
+</section>
+
+<style>
+.projects{padding:4vh var(--pad) 12vh;display:grid;gap:clamp(4rem,10vh,7rem)}
+.proj{max-width:1080px;width:100%;margin:0 auto;scroll-margin-top:6.5rem}
+.proj__media{border-radius:28px;overflow:hidden;aspect-ratio:16/9;background:#D8D8DC;display:block}
+.proj__media img{width:100%;height:100%;object-fit:cover}
+.proj__media.fit img{object-fit:contain;background:#151515}
+.plan{position:relative;color:#fff;background-color:var(--blue);background-image:linear-gradient(rgba(255,255,255,.17) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.17) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px;display:grid;place-items:center;padding:6%}
+.plan svg{width:100%;max-width:760px;height:auto;overflow:visible}
+.plan svg text{font-family:"Space Mono",monospace;font-size:15px;fill:#fff;letter-spacing:.04em}
+.plan svg .big{font-family:"Unbounded",sans-serif;font-weight:800;font-size:44px;letter-spacing:0}
+.plan .lab{position:absolute;left:1.4rem;top:1.2rem;opacity:.85}
+.proj h3{font:400 clamp(1.5rem,3vw,2.2rem)/1.2 var(--sans);margin:1.6rem 0 .4rem;letter-spacing:-.01em}
+.proj__tags{color:var(--blue);margin:0 0 1rem;font-size:1.05rem}
+.proj p{max-width:44rem;margin:0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.4rem;padding:.75rem 1.2rem;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.proj__note{display:inline-block;margin-top:1.4rem;color:var(--muted)}
+</style>
+<section class="projects" data-shape="4" aria-label="Projects">
+  <article class="proj" id="p1">
+    <div class="proj__media plan">
+      <span class="lab">Sheet 01 · system sketch</span>
+      <svg viewBox="0 0 760 300" role="img" aria-label="Diagram: Kiplework connects HR, payroll and an e-wallet for staff">
+        <g fill="none" stroke="#fff" stroke-width="2"><rect x="20" y="40" width="200" height="90" rx="10"/><rect x="20" y="170" width="200" height="90" rx="10"/><rect x="290" y="95" width="180" height="110" rx="14" stroke-width="3"/><rect x="540" y="40" width="200" height="90" rx="10"/><rect x="540" y="170" width="200" height="90" rx="10"/><path d="M220 85h40v65h30M220 215h40v-65M470 150h40v-65h30M510 150v65h30" stroke-dasharray="6 6"/></g>
+        <text x="40" y="92">HR RECORDS</text><text x="40" y="222">PAYROLL</text><text x="560" y="92">E-WALLET</text><text x="560" y="222">STAFF APP</text>
+        <text class="big" x="380" y="166" text-anchor="middle" style="font-size:26px">KIPLEWORK</text>
       </svg>
-      <img src="assets/img/awi-cutout.webp" alt="Awi in a dark suit and red tie, smiling" width="718" height="1000">
-      <figcaption class="plate__note">Sheet 01<br>The architect, drawn by hand</figcaption>
-      <span class="plate__scale"><i></i>Scale 1 : 1</span>
-      <span class="seal" lang="ja" role="img" aria-label="Name seal: Awi">アウィ</span>
-    </figure>
-  </div>
-</section>
-
-<style>
-.spec{background:var(--ink);color:var(--paper);padding:2.6rem 0}
-.spec__intro{margin:0 0 1.6rem;font-weight:700}
-.spec dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid color-mix(in srgb,var(--paper) 25%,transparent)}
-.spec dl div{padding:1.2rem 1.2rem 0 0}
-.spec dl div+div{padding-left:1.2rem;border-left:1px solid color-mix(in srgb,var(--paper) 25%,transparent)}
-.spec dt{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:900;letter-spacing:-.03em;line-height:1}
-.spec dd{margin:.5rem 0 0;font-size:.95rem;color:color-mix(in srgb,var(--paper) 72%,transparent);max-width:20ch}
-@media (max-width:760px){.spec dl{grid-template-columns:1fr 1fr;row-gap:1.4rem}.spec dl div:nth-child(3){border-left:0;padding-left:0}}
-</style>
-<section class="spec" aria-labelledby="spec-title">
-  <div class="wrap">
-    <p class="spec__intro" id="spec-title">The fintech platforms I work on at Kiple</p>
-    <dl>
-      <div><dt>12,000+</dt><dd>merchants using them</dd></div>
-      <div><dt>350,000</dt><dd>users on the apps</dd></div>
-      <div><dt>RM50M+</dt><dd>in transactions every month</dd></div>
-      <div><dt>RM10M+</dt><dd>in tenders I've led and supported</dd></div>
-    </dl>
-  </div>
-</section>
-
-<style>
-.sides__head{max-width:40rem;margin-bottom:3rem}
-.sides__head p{color:var(--muted);margin:0}
-.sides{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
-.side{background:var(--surface);border:1px solid var(--rule);border-top:6px solid var(--c);border-radius:6px;padding:clamp(1.5rem,3vw,2.2rem);display:flex;flex-direction:column;gap:1rem}
-.side h3{font-size:1.6rem;line-height:1.15;margin:0;letter-spacing:-.015em}
-.side h3 span{display:block;font:700 1rem/1.4 var(--jp);color:var(--c);letter-spacing:.12em;margin-bottom:.3rem}
-.side p{margin:0}
-.side h4{margin:.4rem 0 0;font-size:.95rem;color:var(--muted);font-weight:500}
-.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
-.chips li{padding:.3rem .75rem;border-radius:999px;background:color-mix(in srgb,var(--c) 10%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);font-size:.92rem;font-weight:500}
-.side figure{margin:.4rem 0 0}
-.side figure img{border-radius:4px;aspect-ratio:16/10;object-fit:cover;width:100%}
-.side figcaption{font-size:.88rem;color:var(--muted);margin-top:.5rem}
-.meet{margin:3.5rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start;max-width:56rem}
-.meet svg{width:64px;height:64px}
-.meet p{margin:0;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.4;font-weight:500;letter-spacing:-.01em}
-@media (max-width:860px){.sides{grid-template-columns:1fr}.meet{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="two-sides">
-  <div class="wrap">
-    <div class="sides__head">
-      <h2>Half architect, half artist</h2>
-      <p>Most people pick one. I never could, so I made them work together.</p>
     </div>
-    <div class="sides">
-      <article class="side" style="--c:var(--blue)">
-        <h3><span lang="ja">設計</span>The architect</h3>
-        <p>As a senior enterprise architect at Kiple, part of Green Packet, I turn business needs into technical solutions and proposals for government and private clients. I'm also the product owner for Kiplework, an HR platform with a built-in e-wallet.</p>
-        <p>I also keep the platforms running: API debugging, SQL and database fixes, and late-night incident calls.</p>
-        <h4>Products I've helped design</h4>
-        <ul class="chips">
-          <li>Superapps</li><li>White-label fintech</li><li>E-wallets</li><li>Earned wage access</li><li>Visa card issuance</li><li>Payment gateways</li><li>Licence plate recognition</li><li>Smart home</li>
+    <h3>01 — Kiplework</h3>
+    <p class="proj__tags">HR platform · Fintech · Product ownership</p>
+    <p>An HR management platform with a built-in e-wallet. As product owner I look after the requirements, the solution design, the people involved and the development work.</p>
+    <span class="proj__note lab">Client work at Kiple</span>
+  </article>
+
+  <article class="proj" id="p2">
+    <div class="proj__media plan">
+      <span class="lab">Sheet 02 · how it thinks</span>
+      <svg viewBox="0 0 760 300" role="img" aria-label="Diagram: business signals go into AI, which suggests opportunities">
+        <g fill="none" stroke="#fff" stroke-width="2"><circle cx="110" cy="150" r="80"/><circle cx="380" cy="150" r="95" stroke-width="3"/><circle cx="650" cy="150" r="80"/><path d="M190 150h95M475 150h95" stroke-dasharray="6 6"/><path d="M275 143l10 7-10 7M560 143l10 7-10 7"/></g>
+        <text x="110" y="155" text-anchor="middle">SIGNALS</text><text class="big" x="380" y="166" text-anchor="middle">AI</text><text x="650" y="155" text-anchor="middle">IDEAS</text>
+      </svg>
+    </div>
+    <h3>02 — FlowHub</h3>
+    <p class="proj__tags">AI · Hackathon · Team project</p>
+    <p>A platform that helps businesses spot new opportunities. Built with Azim, and a grand finalist at the Google hackathon in 2026.</p>
+    <a class="btn lab" href="https://github.com/azmfrsdev/flowhub" target="_blank" rel="noopener">View project ↗</a>
+  </article>
+
+  <article class="proj" id="p3">
+    <div class="proj__media"><img src="assets/img/design-large.webp" alt="A collage of posters and event graphics designed by Awi" loading="lazy" width="1080" height="1080"></div>
+    <h3>03 — Design work</h3>
+    <p class="proj__tags">Posters · Video · Event media</p>
+    <p>Freelance multimedia design since 2018: posters, videos and interviews for companies, university events and people who want to look their best.</p>
+    <a class="btn lab" href="https://www.canva.com/design/DAGN1v_Amdo/yCgaQbrSfXwrzU-m0V85uQ/edit?utm_content=DAGN1v_Amdo&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener">View project ↗</a>
+  </article>
+
+  <article class="proj" id="p4">
+    <div class="proj__media fit"><img src="assets/img/uniawi1-large.webp" alt="Cover of the book Uni Awi: Final Year Project Disaster" loading="lazy" width="1333" height="1333"></div>
+    <h3>04 — Uni Awi: Final Year Project Disaster</h3>
+    <p class="proj__tags">Book · Writing · Layout</p>
+    <p>My own book about the chaos of a final year project, written and designed from cover to cover.</p>
+    <a class="btn lab" href="assets/img/UniAwi1.pdf" target="_blank" rel="noopener">View project ↗</a>
+  </article>
+
+  <article class="proj" id="p5">
+    <div class="proj__media fit"><img src="assets/img/indoornav-large.webp" alt="Poster for the indoor navigation system" loading="lazy" width="1400" height="1400"></div>
+    <h3>05 — Indoor navigation system</h3>
+    <p class="proj__tags">Web · Maps · Final year project</p>
+    <p>A web map that guides people around a campus building, using their location.</p>
+    <a class="btn lab" href="https://newqar.github.io/MapKPPIM/" target="_blank" rel="noopener">View project ↗</a>
+  </article>
+
+  <article class="proj" id="p6">
+    <div class="proj__media plan">
+      <span class="lab">Sheet 06 · classifier</span>
+      <svg viewBox="0 0 760 300" role="img" aria-label="Diagram: a leaf photo goes into a model that sorts it into healthy or diseased">
+        <g fill="none" stroke="#fff" stroke-width="2"><path d="M80 210c0-90 60-140 140-150-10 90-60 150-140 150zM80 210l120-130"/><rect x="300" y="90" width="160" height="120" rx="14" stroke-width="3"/><rect x="560" y="40" width="180" height="80" rx="10"/><rect x="560" y="180" width="180" height="80" rx="10"/><path d="M240 150h55M460 150h50v-70h45M510 150v70h45" stroke-dasharray="6 6"/></g>
+        <text class="big" x="380" y="164" text-anchor="middle" style="font-size:26px">MODEL</text><text x="580" y="86">HEALTHY</text><text x="580" y="226">DISEASED</text>
+      </svg>
+    </div>
+    <h3>06 — Tomato leaf disease classification</h3>
+    <p class="proj__tags">Machine learning · Computer vision</p>
+    <p>An image classifier that tells healthy tomato leaves from diseased ones.</p>
+    <a class="btn lab" href="https://github.com/NewQar/Tomato-Leaf-Disease-Classification" target="_blank" rel="noopener">View project ↗</a>
+  </article>
+</section>
+
+<style>
+.profile{padding:14vh var(--pad);scroll-margin-top:4rem}
+.profile__in{max-width:1080px;margin:0 auto}
+.profile__head{display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center;margin-bottom:2.4rem}
+.profile__head img{width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff}
+.profile__head h2{font:600 clamp(1.8rem,4vw,3rem)/1.05 var(--wide);letter-spacing:-.02em;margin:0 0 .5rem}
+.profile__head p{margin:0;color:var(--muted)}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.cell{padding:1.4rem 1.4rem 1.5rem}
+.cell--wide{grid-column:span 2}
+.cell h3{margin:0 0 .9rem;color:var(--blue)}
+.cell ul{list-style:none;margin:0;padding:0}
+.cell li{padding:.5rem 0;border-top:1px solid rgba(48,48,50,.12)}
+.cell li:first-child{border-top:0;padding-top:0}
+.cell li b{display:block;font-weight:600}
+.cell li span{color:var(--muted);font-size:.95rem}
+.cell p{margin:0}
+.cell .art b::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-left:.5rem;vertical-align:middle}
+.profile__links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+@media (max-width:900px){.cells{grid-template-columns:1fr 1fr}.cell--wide{grid-column:span 2}}
+@media (max-width:600px){.cells{grid-template-columns:1fr}.cell--wide{grid-column:auto}.profile__head{grid-template-columns:1fr}}
+</style>
+<section class="profile" id="profile" data-shape="3">
+  <div class="profile__in">
+    <div class="profile__head">
+      <img src="assets/img/awi-face.webp" alt="" width="360" height="360">
+      <div>
+        <h2>Yusuf Al-Qardhawi</h2>
+        <p>Enterprise architect and artist. Grew up between Glasgow, Ishikawa and Malaysia. Most people call me Awi.</p>
+      </div>
+    </div>
+    <div class="cells">
+      <div class="cell cell--wide glass">
+        <h3 class="lab">Experience</h3>
+        <ul>
+          <li><b>Senior Associate, Enterprise Architect · Kiple, Green Packet</b><span>Jul 2025 – now. RM10M+ tenders for government and private clients, product owner for Kiplework, product innovation for tourism, F&amp;B, healthcare and HR.</span></li>
+          <li><b>Associate, Application Back-End Support · Kiple, Green Packet</b><span>Jan 2025 – now. API debugging, SQL and database fixes, incident response.</span></li>
+          <li><b>Intern, Digital &amp; Technology · Khazanah Nasional Berhad</b><span>Aug 2024 – Jan 2025. Data analytics on digital adoption.</span></li>
+          <li><b>Assistant Lecturer &amp; Research Assistant · UiTM</b><span>Oct 2022 – Jan 2024. Material for master's students, data analysis for publications.</span></li>
+          <li class="art"><b>Freelance Multimedia Designer</b><span>2018 – now. Posters, videos and interviews.</span></li>
+          <li class="art"><b>Japanese Translator &amp; Typographer · UKM, Bangi</b><span>2017 – 2018. Japanese lectures into Malay and English.</span></li>
         </ul>
-        <h4>New markets I'm exploring</h4>
-        <ul class="chips"><li>Tourism</li><li>Food and beverage</li><li>Healthcare</li><li>HR</li></ul>
-      </article>
-      <article class="side" style="--c:var(--red)">
-        <h3><span lang="ja">芸術</span>The artist</h3>
-        <p>I've been making art for longer than I've been writing code. Since 2018 I've worked as a freelance multimedia designer, making posters, videos and interviews that build the image of companies and people.</p>
-        <p>At university I designed for the media club, and before that I worked as a Japanese translator and typographer.</p>
-        <figure>
-          <img src="assets/img/design-large.webp" alt="A collage of posters and event graphics designed by Awi" loading="lazy" width="1080" height="1080">
-          <figcaption>Posters and event graphics from the last few years</figcaption>
-        </figure>
-        <h4>What I make it with</h4>
-        <ul class="chips"><li>Photoshop</li><li>Premiere Pro</li><li>Canva</li><li>CapCut</li><li>Sony Vegas</li></ul>
-      </article>
+      </div>
+      <div class="cell glass">
+        <h3 class="lab">What I design</h3>
+        <p>Superapps, white-label fintech, e-wallets, earned wage access, Visa card issuance, payment gateways, licence plate recognition and smart home systems.</p>
+      </div>
+      <div class="cell glass">
+        <h3 class="lab">Education</h3>
+        <ul>
+          <li><b>Master's in Computer Science, UiTM</b><span>2026 – 2028</span></li>
+          <li><b>Bachelor's in Computer Science, UiTM</b><span>2021 – 2025</span></li>
+          <li><b>Matriculation College, Melaka</b><span>2019 – 2021</span></li>
+          <li><b>Tatsunokuchi Junior High, Ishikawa</b><span>2013 – 2016</span></li>
+          <li><b>St Mungo's Primary, Glasgow</b><span>2005 – 2010</span></li>
+        </ul>
+      </div>
+      <div class="cell glass">
+        <h3 class="lab">Code and tools</h3>
+        <p>JavaScript, Python, Java, PHP, C++, SQL, HTML, CSS, React, Flask. Power BI, MATLAB, VS Code, Git, MySQL, Postman, Alibaba Cloud.</p>
+      </div>
+      <div class="cell glass">
+        <h3 class="lab">Art and design tools</h3>
+        <p>Photoshop, Premiere Pro, Canva, CapCut, Sony Vegas. Malay (native), English (fluent), Japanese (conversational).</p>
+      </div>
+      <div class="cell cell--wide glass">
+        <h3 class="lab">Competitions</h3>
+        <p>Finalist or winner at Touch 'n Go FinHack 2026, AI Google Builders Cup 2026, VHack USM 2024, HatchQuest UTM 2024, Ideathon UiTM 2024, Tech Entrepreneur UiTM 2024, PPKOMP IIUM 2023 and 2024, and Java Matriculation 2020.</p>
+      </div>
+      <div class="cell glass">
+        <h3 class="lab">Beyond work</h3>
+        <p>Course rep, orientation facilitator for four intakes, volunteering club VP during COVID-19, and singles badminton for Nomi City, Ishikawa.</p>
+      </div>
     </div>
-    <div class="meet">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="18" fill="none" stroke="var(--blue)" stroke-width="5"/><circle cx="40" cy="32" r="18" fill="none" stroke="var(--red)" stroke-width="5"/></svg>
-      <p>Art on its own is nice to look at. Put it inside a product and it helps people trust it, understand it and want to use it. That's what I bring to the tech side.</p>
+    <div class="profile__links">
+      <a class="btn lab" href="assets/pdf/CV.pdf" download="Yusuf_Al-Qardhawi_CV.pdf">Download CV ↓</a>
+      <a class="btn lab" href="https://www.linkedin.com/in/newqar" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
   </div>
 </section>
 
 <style>
-.journey{background:var(--surface);border-block:1px solid var(--rule)}
-.journey__head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}
-.journey__head p{margin:0;color:var(--muted);max-width:30rem}
-.line{list-style:none;margin:0 0 3.5rem;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
-.line::before{content:"";position:absolute;left:10%;right:10%;top:11px;height:6px;border-radius:3px;background:var(--ink)}
-.line li{text-align:center;padding:0 .4rem}
-.line li::before{content:"";display:block;width:28px;height:28px;margin:0 auto .8rem;border-radius:50%;background:var(--surface);border:6px solid var(--ink);position:relative}
-.line li:last-child::before{border-color:var(--blue)}
-.line b{display:block;font-size:1.1rem;line-height:1.2}
-.line span{display:block;font-size:.88rem;color:var(--muted);margin-top:.15rem}
-.legend{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.92rem;color:var(--muted);margin:-.6rem 0 1.4rem}
-.legend span{display:inline-flex;align-items:center;gap:.45rem}
-.legend span::before{content:"";width:14px;height:14px;border-radius:50%;border:4px solid var(--k)}
-.lines{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem}
-.lines h3{font-size:1.15rem;margin:0 0 1.4rem}
-.track{list-style:none;margin:0;padding:0;position:relative}
-.track::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:6px;border-radius:3px;background:var(--rule)}
-.track li{position:relative;padding:0 0 1.8rem 2.6rem}
-.track li:last-child{padding-bottom:0}
-.track li::before{content:"";position:absolute;left:0;top:.3rem;width:24px;height:24px;border-radius:50%;background:var(--surface);border:5px solid var(--k,var(--ink))}
-.track .art{--k:var(--red)}.track .tech{--k:var(--blue)}
-.track time{display:block;font-size:.9rem;font-weight:500;color:var(--muted)}
-.track b{display:block;font-size:1.1rem;line-height:1.3;margin:.1rem 0}
-.track em{display:block;font-style:normal;font-weight:500;margin-bottom:.3rem}
-.track p{margin:0;color:var(--muted);font-size:.98rem;max-width:34rem}
-@media (max-width:860px){.lines{grid-template-columns:1fr}}
-@media (max-width:720px){
-  .line{grid-template-columns:1fr;gap:1.2rem;padding-left:.5rem}
-  .line::before{left:19px;right:auto;top:10px;bottom:10px;width:6px;height:auto}
-  .line li{text-align:left;display:grid;grid-template-columns:28px 1fr;column-gap:1rem}
-  .line li::before{margin:0;grid-row:span 2}
-}
+.how{padding:12vh var(--pad) 16vh}
+.how__in{max-width:1080px;margin:0 auto}
+.how h2{font:400 clamp(1.9rem,4vw,3rem)/1.15 var(--sans);margin:0 0 2.4rem;text-align:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.steps li{padding:1.6rem 1.5rem 1.8rem}
+.steps .lab{color:var(--blue)}
+.steps h3{font:600 1.3rem/1.25 var(--wide);margin:.8rem 0 .6rem;letter-spacing:-.01em}
+.steps p{margin:0;color:var(--muted)}
+@media (max-width:800px){.steps{grid-template-columns:1fr}}
 </style>
-<section class="sec journey" id="journey">
-  <div class="wrap">
-    <div class="journey__head">
-      <h2 style="margin:0">How I got here</h2>
-      <p>Three countries and five stops so far. The details below are newest first.</p>
-    </div>
-    <ol class="line" aria-label="Places I've lived and studied">
-      <li><b>Glasgow</b><span>Primary school, 2005</span></li>
-      <li><b>Ishikawa</b><span>Junior high, 2013</span></li>
-      <li><b>Melaka</b><span>Matriculation, 2019</span></li>
-      <li><b>Shah Alam</b><span>UiTM, 2021</span></li>
-      <li><b>Kiple</b><span>Fintech, 2025</span></li>
+<section class="how" data-shape="3">
+  <div class="how__in">
+    <div class="rule" aria-hidden="true">+<i></i>+</div>
+    <h2>How I work</h2>
+    <ol class="steps">
+      <li class="glass"><span class="lab">Step 01</span><h3>Take it apart</h3><p>I break the business problem into its parts and find what really needs solving before anything gets designed.</p></li>
+      <li class="glass"><span class="lab">Step 02</span><h3>Give it character</h3><p>I shape how it looks and feels, so people trust it and want to use it. This is where the artist comes in.</p></li>
+      <li class="glass"><span class="lab">Step 03</span><h3>Make it hold up</h3><p>I make sure the architecture is solid: the APIs, the data and the payments, so it works on a busy day.</p></li>
     </ol>
-    <div class="lines">
-      <div>
-        <h3>Work</h3>
-        <p class="legend"><span style="--k:var(--blue)">Tech and architecture</span><span style="--k:var(--red)">Art and design</span></p>
-        <ol class="track">
-          <li class="tech"><time>Jul 2025 – now</time><b>Senior Associate, Enterprise Architect</b><em>Kiple, Green Packet</em><p>Lead and support tenders and strategic projects worth over RM10 million. Product owner for Kiplework. Lead the company's product innovation work.</p></li>
-          <li class="tech"><time>Jan 2025 – now</time><b>Associate, Application Back-End Support</b><em>Kiple, Green Packet</em><p>Second-level support for fintech platforms: API integrations, backend issues, SQL and database fixes, using Postman, MySQL, Python and PHP. Includes after-hours and incident response.</p></li>
-          <li class="tech"><time>Aug 2024 – Jan 2025</time><b>Intern, Digital &amp; Technology Department</b><em>Khazanah Nasional Berhad</em><p>Data analytics for projects and research on digital adoption.</p></li>
-          <li class="tech"><time>Oct 2022 – Jan 2024</time><b>Assistant Lecturer &amp; Research Assistant</b><em>UiTM, Faculty of Computer Science and Mathematics</em><p>Put together lecture and research material for master's students, and ran data analysis for lecturers' publications.</p></li>
-          <li class="art"><time>2018 – now</time><b>Freelance Multimedia Designer</b><p>Posters, videos and interviews that grow the image of companies and individuals.</p></li>
-          <li class="art"><time>2017 – 2018</time><b>Japanese Translator &amp; Typographer</b><em>UKM, Bangi</em><p>Translated lectures from a Japanese university into Malay and English for UKM lecturers.</p></li>
-        </ol>
-      </div>
-      <div>
-        <h3>Study</h3>
-        <ol class="track">
-          <li><time>2026 – 2028</time><b>Master's in Computer Science</b><em>Universiti Teknologi MARA</em><p>Thesis on large language models for cardiovascular data analysis.</p></li>
-          <li><time>2021 – 2025</time><b>Bachelor's in Computer Science</b><em>Universiti Teknologi MARA</em></li>
-          <li><time>2019 – 2021</time><b>Matriculation College</b><em>Melaka, Malaysia</em></li>
-          <li><time>2013 – 2016</time><b>Tatsunokuchi Junior High</b><em>Ishikawa, Japan</em></li>
-          <li><time>2005 – 2010</time><b>St Mungo's Primary</b><em>Glasgow, Scotland</em></li>
-        </ol>
-      </div>
-    </div>
   </div>
 </section>
 
 <style>
-.work__head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}
-.work__head a{font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
-.proj{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:6px;overflow:hidden;text-decoration:none}
-.proj img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--rule)}
-.proj div{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
-.proj small{color:var(--muted);font-weight:500}
-.proj b{font-size:1.2rem;line-height:1.25}
-.proj p{margin:0;color:var(--muted);font-size:.97rem}
-.proj u{margin-top:auto;padding-top:.8rem;text-decoration:none;font-weight:700;color:var(--blue)}
-.proj:hover u{text-decoration:underline}
-.proj--text{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.proj--text small,.proj--text p{color:color-mix(in srgb,var(--paper) 72%,transparent)}
-.proj--text u{color:var(--paper)}
-@media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.contact{min-height:100vh;padding:14vh var(--pad) 9rem;display:grid;align-content:center;justify-items:center;text-align:center}
+.contact p{margin:0 0 1rem;color:var(--muted)}
+.contact__big{font:800 clamp(2.8rem,11vw,10rem)/1 var(--wide);letter-spacing:-.03em;text-decoration:none;display:block;transition:color .25s}
+.contact__big:hover{color:var(--blue)}
+.contact__mail{font-size:clamp(1.05rem,2.4vw,1.4rem);margin-top:1.4rem;border-bottom:2px dotted var(--ink);text-decoration:none;padding-bottom:.2rem;word-break:break-all}
+.contact__links{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;list-style:none;margin:2.4rem 0 0;padding:0}
+.contact__links .btn{margin:0}
+.contact__foot{margin-top:4rem;display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;color:var(--muted)}
 </style>
-<section class="sec" id="work">
-  <div class="wrap">
-    <div class="work__head">
-      <h2 style="margin:0">Things I've made</h2>
-      <a href="https://github.com/NewQar" target="_blank" rel="noopener">More on GitHub</a>
-    </div>
-    <div class="grid">
-      <a class="proj proj--text" href="https://github.com/azmfrsdev/flowhub" target="_blank" rel="noopener">
-        <div><small>AI, hackathon</small><b>FlowHub</b><p>A platform that helps businesses spot new opportunities. Google hackathon grand finalist, built with Azim.</p><u>See the code</u></div>
-      </a>
-      <a class="proj" href="https://newqar.github.io/MapKPPIM/" target="_blank" rel="noopener">
-        <img src="assets/img/indoornav-thumb.webp" alt="Poster for the indoor navigation project" loading="lazy">
-        <div><small>Web</small><b>Indoor navigation system</b><p>A web map that guides people around a campus building.</p><u>Try the demo</u></div>
-      </a>
-      <a class="proj" href="assets/img/UniAwi1.pdf" target="_blank" rel="noopener">
-        <img src="assets/img/uniawi1-thumb.webp" alt="Cover of the book Uni Awi: Final Year Project Disaster" loading="lazy">
-        <div><small>Book</small><b>Uni Awi: Final Year Project Disaster</b><p>My own book about the chaos of a final year project, written and designed by me.</p><u>Read the book</u></div>
-      </a>
-      <a class="proj" href="https://www.canva.com/design/DAGN1v_Amdo/yCgaQbrSfXwrzU-m0V85uQ/edit?utm_content=DAGN1v_Amdo&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener">
-        <img src="assets/img/design-thumb.webp" alt="A collage of design work" loading="lazy">
-        <div><small>Design</small><b>Design portfolio</b><p>Posters, social media and event graphics.</p><u>Open the portfolio</u></div>
-      </a>
-      <a class="proj proj--text" href="https://github.com/NewQar/Tomato-Leaf-Disease-Classification" target="_blank" rel="noopener">
-        <div><small>Machine learning</small><b>Tomato leaf disease classification</b><p>An image classifier that tells healthy tomato leaves from diseased ones.</p><u>See the code</u></div>
-      </a>
-      <a class="proj proj--text" href="https://github.com/NewQar/AR-GreenCity" target="_blank" rel="noopener">
-        <div><small>AR</small><b>AR Green City</b><p>An augmented reality project about greener cities.</p><u>See the code</u></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<style>
-.more{background:var(--surface);border-block:1px solid var(--rule)}
-.more__grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-.more h3{font-size:1.25rem;margin:0 0 .4rem}
-.more__grid > div > p{margin:0 0 1.2rem;color:var(--muted)}
-.comps{list-style:none;margin:0;padding:0;columns:2;column-gap:1.5rem}
-.comps li{break-inside:avoid;padding:.55rem 0;border-bottom:1px solid var(--rule)}
-.comps li span{color:var(--muted)}
-.beyond{list-style:none;margin:0;padding:0}
-.beyond li{padding:.8rem 0;border-bottom:1px solid var(--rule)}
-.beyond li:first-child{padding-top:0}
-.beyond b{display:block}
-.beyond span{color:var(--muted);font-size:.97rem}
-.skills{margin-top:4rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding-top:2rem;border-top:2px solid var(--ink)}
-.skills h3{font-size:1.05rem}
-.skills p{margin:0;color:var(--muted)}
-@media (max-width:860px){.more__grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.comps{columns:1}.skills{grid-template-columns:1fr}}
-</style>
-<section class="sec more" id="more">
-  <div class="wrap">
-    <h2>Beyond the job</h2>
-    <div class="more__grid">
-      <div>
-        <h3>Competitions</h3>
-        <p>Finalist or winner at these, from matriculation through my degree and into work.</p>
-        <ul class="comps">
-          <li>Touch 'n Go FinHack <span>2026</span></li>
-          <li>AI Google Builders Cup <span>2026</span></li>
-          <li>VHack, USM <span>2024</span></li>
-          <li>HatchQuest, UTM <span>2024</span></li>
-          <li>Ideathon, UiTM <span>2024</span></li>
-          <li>Tech Entrepreneur, UiTM <span>2024</span></li>
-          <li>PPKOMP, IIUM <span>2023 and 2024</span></li>
-          <li>Java Matriculation <span>2020</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Leading and helping out</h3>
-        <ul class="beyond">
-          <li><b>College, faculty and course representative</b><span>Ran student events and spoke up for students on problems and benchmarking.</span></li>
-          <li><b>Orientation week facilitator, UiTM</b><span>Guided new students through four intakes, 2022 to 2024.</span></li>
-          <li><b>Vice president, volunteering club, matriculation</b><span>Handed out masks and basic needs around campus during COVID-19.</span></li>
-          <li><b>Badminton for Nomi City, Ishikawa</b><span>Singles player, top two at district and southern prefecture level, 2014 and 2015.</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="skills">
-      <div><h3>Code</h3><p>JavaScript, Python, Java, PHP, C++, SQL, HTML, CSS, React, Flask</p></div>
-      <div><h3>Tools</h3><p>Power BI, MATLAB, VS Code, Git, MySQL, Postman, Alibaba Cloud</p></div>
-      <div><h3>Design and media</h3><p>Photoshop, Premiere Pro, Canva, CapCut, Sony Vegas</p></div>
-      <div><h3>Languages</h3><p>Malay (native), English (fluent), Japanese (conversational)</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.contact{background:var(--blue);color:var(--on-blue);padding:clamp(4rem,9vw,7rem) 0}
-.contact h2{font-size:clamp(2.4rem,6vw,4.5rem);max-width:15ch}
-.contact__mail{display:inline-block;font-size:clamp(1.3rem,3.6vw,2.4rem);font-weight:700;text-decoration-thickness:3px;text-underline-offset:.2em;margin:.5rem 0 2.5rem;word-break:break-word}
-.contact__links{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;margin:0;padding:0}
-.contact__links a{display:inline-block;padding:.7rem 1.2rem;border:2px solid currentColor;border-radius:999px;text-decoration:none;font-weight:700}
-.contact__links a:hover{background:var(--on-blue);color:var(--blue)}
-.contact :focus-visible{outline-color:var(--on-blue)}
-.foot{padding:1.6rem 0;color:var(--muted);font-size:.92rem}
-.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-</style>
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Need a system people will love using? Let's talk.</h2>
-    <a class="contact__mail" href="mailto:yusufalqardhawi@gmail.com">yusufalqardhawi@gmail.com</a>
-    <ul class="contact__links">
-      <li><a href="https://api.whatsapp.com/send?phone=60143778501&amp;text=Hey%20Awi!" target="_blank" rel="noopener">WhatsApp: +60 14-377 8501</a></li>
-      <li><a href="https://www.linkedin.com/in/newqar" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://github.com/NewQar" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.instagram.com/newqardhawi" target="_blank" rel="noopener">Instagram</a></li>
-    </ul>
-  </div>
+<section class="contact" id="contact" data-shape="5">
+  <p class="lab">Got a project, a role or a question?</p>
+  <a class="contact__big" href="mailto:yusufalqardhawi@gmail.com">LET'S TALK</a>
+  <a class="contact__mail" href="mailto:yusufalqardhawi@gmail.com">yusufalqardhawi@gmail.com</a>
+  <ul class="contact__links">
+    <li><a class="btn lab" href="https://api.whatsapp.com/send?phone=60143778501&amp;text=Hey%20Awi!" target="_blank" rel="noopener">WhatsApp +60 14-377 8501</a></li>
+    <li><a class="btn lab" href="https://www.linkedin.com/in/newqar" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a class="btn lab" href="https://github.com/NewQar" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a class="btn lab" href="https://www.instagram.com/newqardhawi" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+  <div class="contact__foot lab"><span>© <span id="yr">2026</span> Yusuf Al-Qardhawi bin Mohd Zaki</span><span lang="ja">よろしくお願いします</span></div>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <span>© <span id="yr">2026</span> Yusuf Al-Qardhawi bin Mohd Zaki</span>
-    <span lang="ja">よろしくお願いします</span>
-  </div>
-</footer>
-
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
+// Projects menu
+const btn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+const setMenu = open => { btn.setAttribute('aria-expanded', open); menu.classList.toggle('open', open); };
+btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { setMenu(false); btn.focus(); } });
+document.addEventListener('click', e => { if (!e.target.closest('.chrome')) setMenu(false); });
+// Big PROJECTS word slides with scroll
+const mq = document.querySelector('.marquee'), word = document.querySelector('.marquee__word');
+let ticking = false;
+function slide() {
+  const r = mq.getBoundingClientRect(), span = r.height - innerHeight;
+  const p = Math.min(1, Math.max(0, -r.top / span));
+  const travel = word.scrollWidth + innerWidth * 0.3;
+  word.style.transform = `translateX(${innerWidth * 0.3 - p * travel * 0.85}px)`;
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(slide); } }, { passive: true });
+addEventListener('resize', slide); slide();
+// Which shape the object should take: the section under the middle of the screen
+window.__shape = 0;
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) window.__shape = +e.target.dataset.shape; }), { rootMargin: '-50% 0px -50% 0px' });
+document.querySelectorAll('[data-shape]').forEach(s => io.observe(s));
+</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('stage');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+catch (e) { canvas.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 50);
+camera.position.set(0, 0.35, 5.2);
+camera.lookAt(0, 0, 0);
+const pm = new THREE.PMREMGenerator(renderer);
+scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+[[0xff9ad5, -3, 1, 2], [0xa8ffc4, 3, -0.5, 2], [0x8fa4ff, 0, 3, 1], [0xfff0a0, 0, -2, 3]].forEach(([c, x, y, z]) => {
+  const l = new THREE.PointLight(c, 18, 12); l.position.set(x, y, z); scene.add(l);
+});
+
+// One thin disc per slice. A morph target turns its round edge into a rounded square.
+const N = 56, H = 2.5, sliceH = 0.026;
+const geo = new THREE.CylinderGeometry(1, 1, sliceH, 72, 1, false);
+const sq = geo.attributes.position.clone();
+for (let i = 0; i < sq.count; i++) {
+  const x = sq.getX(i), z = sq.getZ(i), len = Math.hypot(x, z);
+  if (len < 1e-4) continue;
+  const a = Math.atan2(z, x), n = 7;
+  const r = 0.9 / Math.pow(Math.pow(Math.abs(Math.cos(a)), n) + Math.pow(Math.abs(Math.sin(a)), n), 1 / n);
+  sq.setXYZ(i, Math.cos(a) * r * len, sq.getY(i), Math.sin(a) * r * len);
+}
+const tmp = new THREE.BufferGeometry(); tmp.setAttribute('position', sq); tmp.setIndex(geo.index); tmp.computeVertexNormals();
+geo.morphAttributes.position = [sq];
+geo.morphAttributes.normal = [tmp.attributes.normal];
+
+const mat = new THREE.MeshPhysicalMaterial({
+  color: 0xf6f6fa, roughness: 0.2, metalness: 0.15, clearcoat: 0.7, clearcoatRoughness: 0.2,
+  iridescence: 1, iridescenceIOR: 1.45, iridescenceThicknessRange: [180, 820], envMapIntensity: 1.15
+});
+const group = new THREE.Group(); scene.add(group);
+const slices = [];
+for (let i = 0; i < N; i++) {
+  const m = new THREE.Mesh(geo, mat);
+  m.morphTargetInfluences = [0];
+  group.add(m);
+  slices.push({ m, r: 0.01, s: 0, tw: 0, y: 0, tilt: 0 });
+}
+
+// The four shapes, each a rule for every slice (t goes 0 at the bottom to 1 at the top)
+const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const shapes = [
+  { // 0 orb: the idea
+    pos: -1.75, x: 0, scale: 1.25, slice: (t, i) => ({ r: 0.04 + 0.98 * Math.sqrt(Math.max(0, 1 - (2 * t - 1) ** 2)), s: 0, tw: 0, gap: 1, tilt: 0 }) },
+  { // 1 tower: the architecture
+    pos: -0.45, x: 0, scale: 0.9, slice: (t, i) => {
+      const r = t < 0.5 ? 0.62 : t < 0.74 ? 0.5 : t < 0.9 ? 0.37 : 0.37 - ss(0.9, 1, t) * 0.3;
+      return { r, s: 1, tw: t * 1.6, gap: 1, tilt: 0 };
+    } },
+  { // 2 vase: the art
+    pos: 0.05, x: 0, scale: 0.95, slice: (t, i) => ({ r: 0.22 + 0.42 * Math.sin(Math.PI * t * 0.95) ** 2 + 0.16 * Math.sin(Math.PI * t * 3.2 + 0.6) ** 2, s: 0, tw: Math.sin(t * Math.PI) * 0.9, gap: 1.12, tilt: 0 }) },
+  { // 3 dissected: everything pulled apart
+    pos: 0, x: 0, scale: 0.85, slice: (t, i) => ({ r: 0.3 + 0.55 * Math.sqrt(Math.max(0, 1 - (2 * t - 1) ** 2)), s: 0.5, tw: i * 0.11, gap: 1.75, tilt: Math.sin(i * 0.55) * 0.32 }) }
+];
+// 4: projects. The vase steps aside and peeks in from the right edge. 5: contact. The orb hangs from the top.
+shapes[4] = { ...shapes[2], pos: 0, x: 2.6, scale: 0.6, m: { x: 1.2, scale: 0.55 } };
+// tall phone screens: keep the object clear of the text
+shapes[1].m = { pos: -1.25, scale: 0.75 };
+shapes[2].m = { pos: 0.75, scale: 0.62 };
+shapes[5] = { ...shapes[0], pos: 2.05, x: 0, scale: 0.85 };
+
+let gX = 0, gPos = shapes[0].pos, gScale = 1, spin = 0, px = 0, py = 0, tx = 0, ty = 0;
+addEventListener('pointermove', e => { tx = e.clientX / innerWidth - 0.5; ty = e.clientY / innerHeight - 0.5; }, { passive: true });
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+  // keep the object inside narrow phone screens
+  camera.position.z = w / h < 0.8 ? 5.2 / Math.max(0.5, (w / h) / 0.8) * 0.8 : 5.2;
+}
+addEventListener('resize', resize); resize();
+
+const clock = new THREE.Clock();
+function frame() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const k = still ? 1 : 1 - Math.exp(-dt * 3.2);
+  const base = shapes[window.__shape] || shapes[0], phone = camera.aspect < 0.8;
+  const S = phone && base.m ? { ...base, ...base.m } : base;
+  for (let i = 0; i < N; i++) {
+    const t = i / (N - 1), o = S.slice(t, i), c = slices[i];
+    c.r += (o.r - c.r) * k; c.s += (o.s - c.s) * k; c.tw += (o.tw - c.tw) * k; c.tilt += (o.tilt - c.tilt) * k;
+    c.y += ((t - 0.5) * H * o.gap - c.y) * k;
+    c.m.scale.set(Math.max(c.r, 0.001), 1, Math.max(c.r, 0.001));
+    c.m.position.y = c.y; c.m.rotation.y = c.tw; c.m.rotation.z = c.tilt;
+    c.m.morphTargetInfluences[0] = c.s;
+  }
+  gPos += (S.pos - gPos) * k; gX += ((S.x || 0) * (phone ? 1 : Math.min(1, camera.aspect / 1.4)) - gX) * k; gScale += (S.scale - gScale) * k;
+  px += (tx - px) * 0.05; py += (ty - py) * 0.05;
+  if (!still) spin += dt * 0.18;
+  group.position.set(gX, gPos, 0); group.scale.setScalar(gScale);
+  group.rotation.set(0.12 + py * 0.25, spin + px * 0.6, 0);
+  renderer.render(scene, camera);
+  if (!still) requestAnimationFrame(frame);
+}
+if (still) { addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true }); frame(); }
+else requestAnimationFrame(frame);
 </script>
 </body>
 </html>
