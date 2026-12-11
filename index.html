@@ -1,548 +1,625 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!--=============== FAVICON ===============-->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
-    <link rel="manifest" href="assets/favicons/site.webmanifest">
-    <link rel="mask-icon" href="assets/favicons/safari-pinned-tab.svg" color="#5bbad5">
-    <link rel="shortcut icon" href="assets/favicons/favicon.ico">
-    <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="msapplication-config" content="assets/favicons/browserconfig.xml">
-    <meta name="theme-color" content="#a789d4">
-
-    <!--=============== BOXICONS ===============-->
-    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
-
-    <!--=============== SWIPER CSS ===============-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-
-    <!--=============== CSS ===============-->
-    <link rel="stylesheet" href="assets/css/styles.css">
-
-    <title> NewQar's Portfolio </title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awi · Enterprise architect &amp; artist | Yusuf Al-Qardhawi</title>
+<meta name="claude:search" content="A personal CV and portfolio site for an enterprise architect who is also an artist. Visitors read a short intro, then experience and education timelines with plain summaries of each role and school, each card with an animated phone or laptop mockup that opens a short animated story with captions, skills, and a compact projects grid. A stack of iridescent 3D slices floats behind the page and reshapes as you scroll, and the background blurs after the first screen. Light grey page with wide techno type, fixed corner links and glass cards, in the style of designer portfolio sites with WebGL objects.">
+<meta name="description" content="Yusuf Al-Qardhawi (Awi): enterprise architect at Kiple, Green Packet, and an artist and multimedia designer since 2018.">
+<meta name="theme-color" content="#F2F2F2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
+<link rel="manifest" href="assets/favicons/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/stories.css">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Space+Grotesk:wght@400;500;600&family=Space+Mono&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* Plan: a lab-grey page with an iridescent sliced object that reshapes per section (orb → tower → vase → dissected). Wide techno type, fixed corner chrome, glass panels. Blue = structure, red seal = the artist's mark. */
+:root{color-scheme:light;--bg:#F2F2F2;--ink:#303032;--muted:#46464B;--line:#BDBDC2;--blue:#3550E8;--red:#C8352A;--glass:rgba(255,255,255,.68);--wide:"Unbounded",sans-serif;--sans:"Space Grotesk",system-ui,sans-serif;--mono:"Space Mono",monospace;--jp:"Zen Old Mincho",serif;--pad:clamp(1.1rem,3vw,2rem)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 1.05rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+.lab{font:400 .8rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.85);border-radius:20px}
+main>section{position:relative;z-index:2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-    <!--=============== HEADER ===============-->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav__logo">NewQar</a>
 
-            <div class="nav__menu">
-                <ul class="nav__list">
-                    <li class="nav__item ">
-                        <a href="#home" class="nav__link">
-                            <i class='bx bx-home'></i>
-                        </a>
-                    </li>
-
-                    <li class="nav__item ">
-                        <a href="#about" class="nav__link">
-                            <i class='bx bx-user'></i>
-                        </a>
-                    </li>
-
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link">
-                            <i class='bx bx-book'></i>
-                        </a>
-                    </li>
-
-                    <li class="nav__item">
-                        <a href="#work" class="nav__link">
-                            <i class='bx bx-briefcase-alt-2'></i>
-                        </a>
-                    </li>
-
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link">
-                            <i class='bx bx-message-square-dots'></i>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
-            <!--=============== theme change button ===============-->
-            <i class='bx bx-moon change-theme change-theme-button' id="theme-button"></i>
-
-        </nav>
-    </header>
-
-    <!--=============== MAIN ===============-->
-    <main class="main">
-        <!--=============== HOME ===============-->
-        <section class="home section" id="home">
-            <div class="home__container container grid">
-                <div class="home__data">
-                    <span class="home__greeting">Hello, I'm</span>
-                    <h1 class="home__name">Yusuf Al-Qardhawi</h1>
-                    <h3 class="home__education">Computer Science Major</h3>
-
-                    <div class="home__button">
-                        <a download="" href="assets/pdf/CV.pdf" class="button button--ghost">
-                            Download CV
-                        </a>
-
-                        <a href="#about" class="button">About</a>
-                    </div>
-                </div>
-
-                <div class="home__handle">
-                    <img src="assets/img/perfil.png" alt="" class="home__img">
-                </div>
-
-                <div class="home__social">
-                    <a href="www.linkedin.com/in/newqar" target="_blank" class="home__social-link">
-                        <i class='bx bxl-linkedin'></i>
-                    </a>
-                    <a href="https://github.com/NewQar" target="_blank" class="home__social-link">
-                        <i class='bx bxl-github'></i>
-                    </a>
-                    <a href="https://www.instagram.com/newqardhawi?" target="_blank" class="home__social-link">
-                        <i class='bx bxl-instagram footer__social-icon'></i>
-                    </a>
-                </div>
-
-                <a href="#about" class="home__scroll">
-                    <i class='bx bx-mouse home__scroll-icon'></i>
-                    <span class="home__scroll-name">Scroll Down</span>
-                </a>
-            </div>
-        </section>
-
-        <!--=============== ABOUT ===============-->
-        <section class="about section" id="about">
-            <span class="section__subtitle">Currently</span>
-            <h2 class="section__title">About Me</h2>
-
-            <div class="about__container container grid">
-                <img src="assets/img/about.jpg" alt="" class="about__img">
-
-                <div class="about__data">
-                    <div class="about__info">
-                        <div class="about__box">
-                            <i class='bx bx-award about__icon'></i>
-                            <h3 class="about__title">Education</h3>
-                            <span class="about__subtitle">Computer Science Masters at UiTM</span>
-                        </div>
-                        <div class="about__box">
-                            <i class='bx bx-briefcase-alt about__icon'></i>
-                            <h3 class="about__title">Work</h3>
-                            <span class="about__subtitle">Entreprise Architect at Green Packet</span>
-                        </div>
-                        <div class="about__box">
-                            <i class='bx bx-support about__icon'></i>
-                            <h3 class="about__title">Languages</h3>
-                            <span class="about__subtitle">English, Japanese, Malay</span>
-                        </div>
-                    </div>
-
-                    <p class="about__description">
-                        I am also a freelance Media Designer for over 6 years counting. Active in academics as well.
-                        Been an assistant researcher and also assistant lecturer in programming and data analysis.
-                        Joined and won numerous competitions like Hackathon, Ideathon, Coding Battles.
-                    </p>
-
-                    <a href="#contact" class="button about__button-contact">Contact Me</a>
-                </div>
-            </div>
-        </section>
-
-        <!--=============== SKILLS ===============-->
-        <section class="skills section" id="skills">
-            <span class="section__subtitle">My Abilities</span>
-            <h2 class="section__title">My Experience</h2>
-
-            <div class="skills__container container grid">
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Working Experience</h3>
-
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Entreprise Architect </h3>                                </h3>
-                                    <span class="skills__level">January 2025 - Present<br>
-                                        Worked on solving business requirements and making them into reality.</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skills__content">
-                    <h3 class="skills__title">UiTM Shah Alam</h3>
-
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Assistant Lecturer</h3>
-                                    <span class="skills__level">Apr 2022 - Aug 2023 · 6 mos<br>
-                                        Worked on a new master course for the faculty with lecturers.</span>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Corporate Account Manager</h3>
-                                    <span class="skills__level">Oct 2022 - Mar 2023 · 1 yr 5 mos<br>
-                                    Designing skills recognised and was taken under the Digital Image Department    
-                                    </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Research Assistant</h3>
-                                    <span class="skills__level">Oct 2022 - Mar 2023 · 6 mos<br>
-                                        Taken under a team to help with data analysis on the performances of staffs.
-                                    </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Freelance Digital Media Designer</h3>
-
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Graphic Designer, Video Editor, UI/UX Designer since 2018. </h3>                                </h3>
-                                    <span class="skills__level"><br>Work done:<br><br>
-                                        <li>International Events Media</li>
-                                        <li>Companies Social Media Contents</li>
-                                        <li>International Universities Benchmarking</li>
-                                        <li>Research Finalization Meetings</li>
-                                        <li>Banners, Posters, Presentations and Books</li></span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Others:</h3>
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Digital & Technology Intern</h3>
-                                    <span class="skills__level">Aug 2024 - Jan 2025 · 5 mos<br>
-                                    Khazanh Nasional Berhad                                       
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Discord  Server Moderator</h3>
-                                    <span class="skills__level">Nov 2017 - Apr 2019 · 1 yr 6 mos<br>
-                                    Designing skills recognised and was taken under the Digital Image Department    
-                                    </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Data Entry Clerk</h3>
-                                    <span class="skills__level">Jun 2016 - Aug 2016 · 3 mos<br>
-                                        Had an apprenticeship with Japan Advanced Institute Librarians, Staffs and Professors and worked as a Librarian and Data Entry Clerk for 3 months. Things that were done during the apprenticeship:
-- Helped key in students, lecturers and researchers data.
-- More than hundreds of data was given every day
-- Numerous new student cards printed every week
-- Every meeting was recorded and noted in reports
-- Listened to meetings about administrations, researches, events and systems on a weekly basis
-- Documents and meeting notes was typed back in an official pdf statement
-                                </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Education:</h3>
-
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Bachelor Degree in Computer Science</h3>
-                                    <span class="skills__level">Oct 2021 -Mar 2025 · 3.5 CGPA <br>
-                                        Majoring in Software Computing at UiTM Shah Alam</span>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Malacca Matriculation College</h3>
-                                    <span class="skills__level">2019 - 2021 · 3.9 CGPA</span>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Tatsunokuchi Junior High, Ishikawa, Japan</h3>
-                                    <span class="skills__level">2013 - Mar 2016 · 3 yrs</span>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">St Mungo Primary, Glasgow, Scotland</h3>
-                                    <span class="skills__level">2006 - 2010 · 5 yrs</span>
-                                    </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!--=============== WORK ===============-->
-        <section class="work section" id="work">
-            <span class="section__subtitle">My Portfolio</span>
-            <h2 class="section__title">Recent Works</h2>
-
-            <div class="work__filters">
-                <span class="work__item active-work" data-filter='all'>All</span>
-                <span class=" work__item" data-filter='.web'>Web</span>
-                <span class=" work__item" data-filter='.book'>Book</span>
-                <span class=" work__item" data-filter='.design'>Design</span>
-            </div>
-
-            <div class="work__container container grid">
-                <div class="work__card mix book">
-                    <img src="assets/img/UniAwi1.png" alt="" class="work__img">
-
-                    <h3 class="work__title">Book: Uni Awi: Final Year Project Disaster</h3>
-
-                    <a href="assets/img/UniAwi1.pdf" class="work__button">
-                        Read and download it here <i class='bx bx-right-arrow work__icon'></i>
-                    </a>
-                </div>
-
-                <div class="work__card mix web">
-                    <img src="assets/img/IndoorNav.png" alt="" class="work__img">
-
-                    <h3 class="work__title">Indoor Navigation System</h3>
-
-                    <a href="https://newqar.github.io/MapKPPIM/" class="work__button">
-                        Demo <i class='bx bx-right-arrow work__icon'></i>
-                    </a>
-                </div>
-
-                <div class="work__card mix design">
-                    <img src="assets/img/Design.png" alt="" class="work__img">
-
-                    <h3 class="work__title">Designs</h3>
-
-                    <a href="https://www.canva.com/design/DAGN1v_Amdo/yCgaQbrSfXwrzU-m0V85uQ/edit?utm_content=DAGN1v_Amdo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" class="work__button">
-                        Presentation <i class='bx bx-right-arrow work__icon'></i>
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- =============== TESTIMONIALS ===============
-        <section class="testimonial section">
-            <span class="section__subtitle">My clients say</span>
-            <h2 class="section__title">Testimonials</h2>
-
-            <div class="testimonial__container container swiper">
-                <div class="swiper-wrapper">
-                    <div class="testimonial__card swiper-slide">
-                        <img src="assets/img/testimonial1.png" alt="" class="testimonial__img">
-
-                        <h3 class="testimonial__name">Jhon Doe</h3>
-                        <p class="testimonial__description">
-                            A really good job, all aspects of the project were done well.
-                            Very creative and thoughtful. I was very impressed and would recommend this to anyone.
-                        </p>
-                    </div>
-
-                    <div class="testimonial__card swiper-slide">
-                        <img src="assets/img/testimonial2.png" alt="" class="testimonial__img">
-
-                        <h3 class="testimonial__name">Ada Hill</h3>
-                        <p class="testimonial__description">
-                            A really good job, all aspects of the project were done well.
-                            Very creative and thoughtful. I was very impressed and would recommend this to anyone.
-                        </p>
-                    </div>
-
-                    <div class="testimonial__card swiper-slide">
-                        <img src="assets/img/testimonial3.png" alt="" class="testimonial__img">
-
-                        <h3 class="testimonial__name">Jessica Park</h3>
-                        <p class="testimonial__description">
-                            A really good job, all aspects of the project were done well.
-                            Very creative and thoughtful. I was very impressed and would recommend this to anyone.
-                        </p>
-                    </div>
-                </div>
-                <div class="swiper-pagination"></div>
-            </div>
-
-        </section> -->
-
-        <!--=============== CONTACT ===============-->
-        <section class="contact section" id="contact">
-            <sapn class="section__subtitle">Get in touch</sapn>
-            <h3 class="section__title">Contact Me</h3>
-
-            <div class="contact__container container grid">
-                <div class="contact__content">
-                    <h3 class="contact__title contact__title-info">Talk to me</h3>
-
-                    <div class="contact__info">
-                        <div class="contact__card">
-                            <i class='bx bx-mail-send contact__card-icon'></i>
-                            <h3 class="contact__card-title">Email</h3>
-                            <span class="contact__card-data">yusufalqardhawi@gmail.com</span>
-
-                            <a href="mailto:yusufalqardhawi@domain.com" target="_blank" class="contact__button">
-                                Email Me <i class='bx bx-right-arrow contact__button-icon'></i>
-                            </a>
-                        </div>
-
-                        <div class="contact__card">
-                            <i class='bx bxl-whatsapp contact__card-icon'></i>
-                            <h3 class="contact__card-title">Whatsapp</h3>
-                            <span class="contact__card-data">014-3778501</span>
-
-                            <a href="https://api.whatsapp.com/send?phone=+60143778501&text=Hey there!" target="_blank"
-                                class="contact__button">
-                                WhatsApp Me <i class='bx bx-right-arrow contact__button-icon'></i>
-                            </a>
-                        </div>
-
-                        <!-- <div class="contact__card">
-                            <i class='bx bxl-twitter contact__card-icon'></i>
-                            <h3 class="contact__card-title">Twitter</h3>
-                            <span class="contact__card-data">usertw</span>
-
-                            <a href="https://twitter.com/usertw" target="_blank" class="contact__button">
-                                Write Me <i class='bx bx-right-arrow contact__button-icon'></i>
-                            </a>
-                        </div> -->
-                    </div>
-                </div>
-
-                <!-- <div class="contact__content">
-                    <h3 class="contact__title contact__title-form">Write Me your Message</h3>
-
-                    <form action="" class="contact__form">
-                        <div class="contact__form-div">
-                            <label for="" class="contact__form-tag">Name</label>
-                            <input type="text" placeholder="Enter name" class="contact__form-input">
-                        </div>
-
-                        <div class="contact__form-div">
-                            <label for="" class="contact__form-tag">Mail</label>
-                            <input type="text" placeholder="Enter email" class="contact__form-input">
-                        </div>
-
-                        <div class="contact__form-div contact__form-area">
-                            <label for="" class="contact__form-tag">Message</label>
-                            <textarea name="" id="" cols="30" rows="10" placeholder="Write your Message"
-                                class="contact__form-input "></textarea>
-                        </div>
-                        <button class="button">
-                            Send Message
-                        </button>
-                    </form>
-                </div> -->
-
-        </section>
-    </main>
-
-    <!--=============== FOOTER ===============-->
-    <footer class="footer">
-        <div class="footer__container container">
-            <h1 class="footer__title">NewQar</h1>
-
-            <ul class="footer__list">
-
-                <li class="footer__item">
-                    <a href="#" class="footer__link">Home</a>
-                </li>
-                <li class="footer__item">
-                    <a href="#about" class="footer__link">About</a>
-                </li>
-                <li class="footer__item">
-                    <a href="#skills" class="footer__link">Skills</a>
-                </li>
-                <li class="footer__item">
-                    <a href="#work" class="footer__link">Work</a>
-                </li>
-                <li class="footer__item">
-                    <a href="#contact" class="footer__link">Contact</a>
-                </li>
-            </ul>
-
-            <ul class="footer__social">
-                <!-- <li class="footer__social-item">
-                    <a href="#" target="_blank" class="footer__social-link">
-                        <i class='bx bxl-facebook footer__social-icon'></i>
-                    </a>
-                </li>
-                <li class="footer__social-item">
-                    <a href="#" target="_blank" class="footer__social-link">
-                        <i class='bx bxl-twitter footer__social-icon'></i>
-                    </a>
-                </li> -->
-                <li class="footer__social-item">
-                    <a href="https://www.instagram.com/newqardhawi" target="_blank" class="footer__social-link">
-                        <i class='bx bxl-linkedin footer__social-icon'></i>
-                    </a>
-                </li>
-                <li class="footer__social-item">
-                    <a href="www.linkedin.com/in/newqar" target="_blank" class="footer__social-link">
-                        <i class='bx bxl-instagram footer__social-icon'></i>
-                    </a>
-                </li>
-            </ul>
-
-            <span class="footer__copy">
-                &#169; 2024 NewQar. All rights reserved.
-            </span>
-        </div>
-    </footer>
-
-    <!--=============== SCROLLREVEAL ===============-->
-
-    <!-- <script src="assets/js/scrollreveal.min.js"></script> -->
-    <script src="https://unpkg.com/scrollreveal/dist/scrollreveal.min.js"></script>
-
-    <!--=============== SWIPER JS ===============-->
-    <script src="assets/js/swiper-bundle.min.js"></script>
-
-    <!--=============== MIXITUP FILTER ===============-->
-    <script src="assets/js/mixitup.min.js"></script>
-
-    <!--=============== MAIN JS ===============-->
-    <script src="assets/js/main.js"></script>
+<style>
+.aura{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aura i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75}
+.aura i:nth-child(1){width:46vmax;height:46vmax;left:30%;top:20%;background:#FBD3EC}
+.aura i:nth-child(2){width:38vmax;height:38vmax;left:42%;top:38%;background:#E2FAD0}
+.aura i:nth-child(3){width:30vmax;height:30vmax;left:20%;top:45%;background:#FFF2B8}
+.aura i:nth-child(4){width:34vmax;height:34vmax;left:55%;top:5%;background:#D5DEFF}
+#stage{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
+.veil{position:fixed;inset:0;z-index:1;pointer-events:none;background:rgba(242,242,242,.5);backdrop-filter:blur(26px) saturate(1.2);-webkit-backdrop-filter:blur(26px) saturate(1.2);opacity:0;transition:opacity .6s ease}
+.veil.on{opacity:1}
+</style>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil" id="veil" aria-hidden="true"></div>
+
+<style>
+.chrome{position:fixed;inset:0 0 auto;z-index:20;padding:1.2rem var(--pad) 0;background:rgba(242,242,242,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.chrome__bar{display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:800 1.35rem/1 var(--wide);letter-spacing:.02em}
+.logo span{display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--red);color:#fff;font:900 .9rem/1 var(--jp);box-shadow:inset 0 0 0 2px rgba(255,255,255,.85),inset 0 0 0 3.5px var(--red)}
+.menu-btn{display:flex;align-items:center;gap:.8rem;background:none;border:0;border-bottom:2px dotted var(--ink);padding:.2rem 0 .45rem;cursor:pointer}
+.menu-btn svg{width:18px;height:18px;transition:transform .35s}
+.menu-btn[aria-expanded="true"] svg{transform:rotate(45deg)}
+.menu{position:absolute;right:var(--pad);top:calc(100% + .6rem);width:min(420px,calc(100vw - 2*var(--pad)));padding:.6rem;display:none}
+.menu.open{display:block}
+.menu a{display:grid;grid-template-columns:2.4rem 1fr auto;align-items:baseline;gap:.4rem;padding:.75rem .8rem;border-radius:12px;text-decoration:none}
+.menu a:hover{background:rgba(255,255,255,.7)}
+.menu b{font-weight:500;font-size:1.05rem}
+.menu small{color:var(--muted)}
+.corner{position:fixed;bottom:1.1rem;z-index:20;display:flex;align-items:center;gap:.55rem;text-decoration:none;border-bottom:2px dotted var(--ink);padding-bottom:.4rem;font-weight:700}
+.corner svg{width:14px;height:14px}
+.corner--l{left:var(--pad)}.corner--r{right:var(--pad)}
+@media (max-width:760px){body::after{content:"";position:fixed;inset:auto 0 0;height:4.2rem;background:linear-gradient(rgba(242,242,242,0),rgba(242,242,242,.96) 55%);z-index:19;pointer-events:none}}
+</style>
+<header class="chrome">
+  <div class="chrome__bar">
+    <a class="logo" href="#home" aria-label="Awi, back to top"><span lang="ja" aria-hidden="true">ア</span>AWI</a>
+    <button class="menu-btn lab" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu [06]
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1v16M1 9h16" stroke="currentColor" stroke-width="2.2"/></svg></button>
+  </div>
+  <nav class="menu glass" id="menu" aria-label="Sections">
+    <a href="#about"><span class="lab">01</span><b>About</b><small class="lab">Intro</small></a>
+    <a href="#experience"><span class="lab">02</span><b>Experience</b><small class="lab">6 roles</small></a>
+    <a href="#education"><span class="lab">03</span><b>Education</b><small class="lab">5 schools</small></a>
+    <a href="#skills"><span class="lab">04</span><b>Skills</b><small class="lab">How I work</small></a>
+    <a href="#projects"><span class="lab">05</span><b>Projects</b><small class="lab">6 projects</small></a>
+    <a href="#contact"><span class="lab">06</span><b>Contact</b><small class="lab">Say hi</small></a>
+  </nav>
+</header>
+<a class="corner corner--l lab" href="#experience">Journey <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12 12 2M4 2h8v8" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
+<a class="corner corner--r lab" href="#contact">Contact <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12 12 2M4 2h8v8" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
+
+<main>
+<style>
+.hero{min-height:100vh;padding:clamp(8rem,18vh,11rem) var(--pad) 6rem}
+.hero h1{font:400 clamp(2.1rem,5.2vw,4.4rem)/1.12 var(--sans);letter-spacing:-.02em;margin:0;max-width:20ch}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero__tags{color:var(--blue);margin:2.2rem 0 0;text-align:right}
+.hero__tags span{opacity:.5;margin:0 .5rem}
+@media (max-width:600px){.hero__tags{text-align:left}}
+.hero__kana{font:700 1rem/1 var(--jp);letter-spacing:.2em;color:var(--red);margin:0 0 1.6rem}
+.hero__now{margin:1.6rem 0 0;max-width:34rem;font-size:1.15rem}
+</style>
+<section class="hero" id="home" data-shape="0" data-veil="0">
+  <p class="hero__kana" lang="ja">ユスフ・アル＝カルダウィ</p>
+  <h1>Architect the system, <em>then make it beautiful</em>.</h1>
+  <p class="hero__now">I'm Yusuf Al-Qardhawi, or Awi. Senior enterprise architect at Kiple, Master's student at UiTM, and an artist since before I could code.</p>
+  <p class="hero__tags lab">Enterprise architecture<span>|</span>Product<span>|</span>Design<span>|</span>Art</p>
+</section>
+
+<style>
+.intro{padding:16vh var(--pad) 12vh;text-align:center;scroll-margin-top:5rem}
+.rule{display:flex;align-items:center;justify-content:center;gap:.8rem;color:var(--muted);margin-bottom:2rem}
+.rule i{width:min(160px,30vw);height:1px;background:var(--line)}
+.intro h2{font:400 clamp(1.9rem,4vw,3rem)/1.15 var(--sans);letter-spacing:-.01em;margin:0 0 1.6rem}
+.intro p{max-width:40rem;margin:0 auto 1.1rem;font-size:1.12rem}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);max-width:960px;margin:3rem auto 0;text-align:left;padding:.4rem}
+.figs div{padding:1.1rem 1.2rem}
+.figs div+div{border-left:1px solid rgba(48,48,50,.15)}
+.figs dt{font:600 clamp(1.4rem,2.6vw,2rem)/1 var(--wide);letter-spacing:-.02em}
+.figs dd{margin:.5rem 0 0;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.figs{grid-template-columns:1fr 1fr}.figs div:nth-child(3){border-left:0}}
+</style>
+<section class="intro" id="about" data-shape="1">
+  <div class="rule" aria-hidden="true">+<i></i>+</div>
+  <h2>From blueprint to brushstroke</h2>
+  <p>I start with structure: what the business needs, how the pieces connect, and what has to stay reliable when real money moves through it.</p>
+  <p>Then the artist in me takes over. I've designed posters, videos and books since 2018, and that's what makes a product feel right instead of just working. At Kiple, part of Green Packet, I get to do both.</p>
+  <dl class="figs glass" aria-label="The fintech platforms I work on at Kiple">
+    <div><dt>12,000+</dt><dd>merchants on the platforms I support</dd></div>
+    <div><dt>350,000</dt><dd>users on those apps</dd></div>
+    <div><dt>RM50M+</dt><dd>in transactions every month</dd></div>
+    <div><dt>RM10M+</dt><dd>in tenders I've led and supported</dd></div>
+  </dl>
+</section>
+
+<style>
+.marquee{height:220vh;position:relative;z-index:0!important}
+.marquee__pin{position:sticky;top:0;height:100vh;display:grid;align-items:center;overflow:hidden}
+.marquee__word{font:800 clamp(5rem,19vw,17rem)/1 var(--wide);letter-spacing:-.02em;white-space:nowrap;margin:0;will-change:transform;transform:translateX(30vw)}
+.idcard{position:absolute;left:var(--pad);bottom:12vh;width:min(380px,calc(100vw - 2*var(--pad)));padding:1.6rem 1.4rem 1rem;text-align:center}
+.idcard img{width:96px;height:96px;border-radius:50%;margin:0 auto 1rem;object-fit:cover;box-shadow:0 0 0 4px #fff}
+.idcard h3{font:500 1.35rem/1.25 var(--sans);margin:0}
+.idcard p{margin:.4rem 0 1rem;color:var(--muted);font-size:.95rem}
+.idcard footer{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:space-between;align-items:center;border-top:1px solid rgba(48,48,50,.15);padding-top:.8rem;font-size:.85rem}
+.idcard footer a{text-decoration:none;border-bottom:2px dotted var(--ink);padding-bottom:.2rem;white-space:nowrap}
+@media (max-width:760px){.idcard{left:50%;transform:translateX(-50%);bottom:9vh}}
+</style>
+<section class="marquee" data-shape="2" data-veil="0" aria-labelledby="journey-word">
+  <div class="marquee__pin">
+    <h2 class="marquee__word" id="journey-word">JOURNEY</h2>
+    <article class="idcard glass">
+      <img src="assets/img/awi-face.webp" alt="Portrait of Awi in a grey suit" width="360" height="360">
+      <h3>Yusuf Al-Qardhawi</h3>
+      <p>Enterprise architect at Kiple<br>Artist and multimedia designer</p>
+      <footer><span>Malaysia · English, Malay, <span lang="ja">日本語</span></span><a class="lab" href="#experience">See my journey ↓</a></footer>
+    </article>
+  </div>
+</section>
+
+<style>
+.tl{padding:12vh var(--pad);scroll-margin-top:4.5rem}
+.tl__in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(230px,.9fr) 2.1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.tl__side{position:sticky;top:7.5rem}
+.tl__side h2{font:600 clamp(1.9rem,3.6vw,2.8rem)/1.05 var(--wide);letter-spacing:-.02em;margin:0 0 1rem}
+.tl__side p{margin:0 0 1.2rem;color:var(--muted)}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.95rem}
+.legend li{display:flex;align-items:center;gap:.6rem}
+.legend li::before{content:"";width:12px;height:12px;border-radius:50%;border:3px solid var(--k)}
+.track{list-style:none;margin:0;padding:0;position:relative}
+.track::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;border-left:2px dotted var(--ink);opacity:.45}
+.stop{position:relative;padding-left:3rem;margin-bottom:1.4rem}
+.stop:last-child{margin-bottom:0}
+.stop::before{content:"";position:absolute;left:0;top:1.35rem;width:24px;height:24px;border-radius:50%;background:var(--bg);border:5px solid var(--k,var(--blue));box-shadow:0 0 0 4px rgba(242,242,242,.9)}
+.stop.art{--k:var(--red)}
+.card{padding:1.4rem 1.5rem 1.5rem}
+.card__top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.card__top time{color:var(--muted)}
+.now{background:var(--k,var(--blue));color:#fff;border-radius:999px;padding:.15rem .6rem}
+.card h3{font:600 1.3rem/1.25 var(--sans);margin:.5rem 0 .15rem}
+.card .org{margin:0 0 .9rem;color:var(--k,var(--blue));font-weight:500}
+.card .gist{margin:0 0 .8rem;font-size:1.08rem}
+.card .gist b{font-weight:600}
+.card ul{margin:0;padding-left:1.1rem;display:grid;gap:.35rem}
+.card li::marker{color:var(--k,var(--blue))}
+.card .tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:1rem 0 0!important;padding:0!important}
+.card .tags li{border:1px solid rgba(48,48,50,.25);border-radius:999px;padding:.2rem .65rem;font-size:.86rem}
+@media (max-width:860px){.tl__in{grid-template-columns:1fr}.tl__side{position:static}}
+@media (max-width:520px){.stop{padding-left:2.2rem}.track::before{left:9px}.stop::before{width:20px;height:20px;border-width:4px}.card{padding:1.2rem}}
+</style>
+<section class="tl" id="experience" data-shape="3">
+  <div class="tl__in">
+    <div class="tl__side">
+      <h2>Experience</h2>
+      <p>From translating lectures to designing fintech systems. Newest first.</p>
+      <ul class="legend">
+        <li style="--k:var(--blue)">Tech and architecture</li>
+        <li style="--k:var(--red)">Art and design</li>
+      </ul>
+    </div>
+    <ol class="track">
+      <li class="stop"><article class="card glass" data-story="ea">
+        <div class="card__top"><time class="lab">Jul 2025 – now</time><span class="now lab">Now</span></div>
+        <h3>Senior Associate, Enterprise Architect</h3>
+        <p class="org">Kiple, Green Packet</p>
+        <p class="gist"><b>In short:</b> I'm the bridge between what a client wants and what our engineers build.</p>
+        <ul>
+          <li>Lead and support tenders and big projects worth over RM10 million, for government and private clients. I turn what they need into technical solutions and proposals.</li>
+          <li>Product owner for Kiplework, an HR platform with a built-in e-wallet. I decide what it needs, shape the design and keep the people and the development on track.</li>
+          <li>Help design how our products are built: superapps, white-label fintech, e-wallets, earned wage access, Visa card issuance, payment gateways, licence plate recognition and smart home systems.</li>
+          <li>Lead product innovation: finding new markets and adapting what we already have for tourism, food and beverage, healthcare and HR.</li>
+          <li>Work with internal teams and clients to check what's needed, test whether it's technically doable, and design a solution that fits.</li>
+        </ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="ops">
+        <div class="card__top"><time class="lab">Jan 2025 – now</time><span class="now lab">Now</span></div>
+        <h3>Associate, Application Back-End Support</h3>
+        <p class="org">Kiple, Green Packet</p>
+        <p class="gist"><b>In short:</b> I keep the payment platforms running, and help fix them fast when something breaks.</p>
+        <ul>
+          <li>Second-level support for fintech platforms with over 12,000 merchants, 350,000 users and more than RM50 million in transactions every month.</li>
+          <li>On call after hours, on weekends and during incidents.</li>
+          <li>Trace problems in API connections, dig into backend issues and run SQL queries to find and fix data problems.</li>
+        </ul>
+        <ul class="tags"><li>Postman</li><li>MySQL</li><li>Python</li><li>PHP</li></ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="kh">
+        <div class="card__top"><time class="lab">Aug 2024 – Jan 2025</time></div>
+        <h3>Intern, Digital &amp; Technology Department</h3>
+        <p class="org">Khazanah Nasional Berhad</p>
+        <p class="gist"><b>In short:</b> My first look at technology inside Malaysia's national investment fund.</p>
+        <ul><li>Helped with data analysis projects and research on how organisations take up digital technology.</li></ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="lec">
+        <div class="card__top"><time class="lab">Oct 2022 – Jan 2024</time></div>
+        <h3>Assistant Lecturer &amp; Research Assistant</h3>
+        <p class="org">Masters Academic Centre, Faculty of Computer Science and Mathematics, UiTM</p>
+        <p class="gist"><b>In short:</b> Helping lecturers behind the scenes while I was still doing my degree.</p>
+        <ul>
+          <li>Put together lecture and research material for lecturers teaching master's students.</li>
+          <li>Ran data analysis that researchers and lecturers used in their publications.</li>
+        </ul>
+      </article></li>
+      <li class="stop art"><article class="card glass" data-story="art">
+        <div class="card__top"><time class="lab">2018 – now</time><span class="now lab">Ongoing</span></div>
+        <h3>Freelance Multimedia Designer</h3>
+        <p class="org">Self-employed</p>
+        <p class="gist"><b>In short:</b> The artist side. I make companies and people look good.</p>
+        <ul><li>Design posters, make videos and run interviews to build the image of companies and individuals.</li></ul>
+        <ul class="tags"><li>Photoshop</li><li>Premiere Pro</li><li>Canva</li><li>CapCut</li><li>Sony Vegas</li></ul>
+      </article></li>
+      <li class="stop art"><article class="card glass" data-story="jp">
+        <div class="card__top"><time class="lab">2017 – 2018</time></div>
+        <h3>Japanese Translator &amp; Typographer</h3>
+        <p class="org">UKM, Bangi</p>
+        <p class="gist"><b>In short:</b> Putting the Japanese I learned in Ishikawa to use.</p>
+        <ul><li>Translated lectures from a university in Japan into Malay and English for lecturers at UKM.</li></ul>
+      </article></li>
+    </ol>
+  </div>
+</section>
+
+<section class="tl" id="education" data-shape="2">
+  <div class="tl__in">
+    <div class="tl__side">
+      <h2>Education</h2>
+      <p>Three countries, five schools, and a lot happening outside class. Newest first.</p>
+    </div>
+    <ol class="track">
+      <li class="stop"><article class="card glass" data-story="msc">
+        <div class="card__top"><time class="lab">2026 – 2028</time><span class="now lab">Now</span></div>
+        <h3>Master's Degree in Computer Science</h3>
+        <p class="org">Universiti Teknologi MARA (UiTM)</p>
+        <p class="gist"><b>In short:</b> Studying alongside my job at Kiple.</p>
+        <ul>
+          <li>Thesis on using large language models to analyse heart data.</li>
+          <li>Competed at Touch 'n Go FinHack 2026 and the AI Google Builders Cup 2026.</li>
+        </ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="bsc">
+        <div class="card__top"><time class="lab">2021 – 2025</time></div>
+        <h3>Bachelor's Degree in Computer Science</h3>
+        <p class="org">Universiti Teknologi MARA (UiTM)</p>
+        <p class="gist"><b>In short:</b> The busy years: studying, working, designing and competing all at once.</p>
+        <ul>
+          <li>College, faculty and course representative. Ran events for students and spoke up for them on problems and benchmarking.</li>
+          <li>Designer for the University Media Club, making posters, videos and media for university events.</li>
+          <li>Picked as an orientation week facilitator for four intakes (Oct 2022, Mar 2023, Oct 2023 and Mar 2024), guiding new students and answering their questions.</li>
+          <li>Worked as an assistant lecturer and research assistant, then interned at Khazanah.</li>
+        </ul>
+        <ul class="tags" aria-label="Competitions as a finalist or winner"><li>PPKOMP IIUM 2023 &amp; 2024</li><li>VHack USM 2024</li><li>HatchQuest UTM 2024</li><li>Ideathon UiTM 2024</li><li>Tech Entrepreneur UiTM 2024</li></ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="mat">
+        <div class="card__top"><time class="lab">2019 – 2021</time></div>
+        <h3>Matriculation College</h3>
+        <p class="org">Melaka, Malaysia</p>
+        <p class="gist"><b>In short:</b> Pre-university, and the start of my competitions.</p>
+        <ul>
+          <li>Vice president of the volunteering club. During COVID-19 we started an aid effort and handed out masks and basic needs around the college.</li>
+          <li>Competed in Java Matriculation 2020.</li>
+        </ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="jhs">
+        <div class="card__top"><time class="lab">2013 – 2016</time></div>
+        <h3>Tatsunokuchi Junior High</h3>
+        <p class="org">Ishikawa, Japan</p>
+        <p class="gist"><b>In short:</b> Three years of school in Japan, and a lot of badminton.</p>
+        <ul><li>Played singles badminton for Nomi City, finishing in the top two at district and southern prefecture level in 2014 and 2015.</li></ul>
+      </article></li>
+      <li class="stop"><article class="card glass" data-story="glw">
+        <div class="card__top"><time class="lab">2005 – 2010</time></div>
+        <h3>St Mungo's Primary</h3>
+        <p class="org">Glasgow, Scotland</p>
+        <p class="gist"><b>In short:</b> Where it all started.</p>
+      </article></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.skills{padding:10vh var(--pad);scroll-margin-top:4.5rem}
+.skills__in{max-width:1120px;margin:0 auto}
+.skills h2{font:600 clamp(1.9rem,3.6vw,2.8rem)/1.05 var(--wide);letter-spacing:-.02em;margin:0 0 2rem}
+.cells{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.cell{padding:1.3rem 1.3rem 1.4rem}
+.cell h3{margin:0 0 .7rem;color:var(--blue)}
+.cell.art h3{color:var(--red)}
+.cell p{margin:0}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;margin:1rem 0 0;padding:0}
+.how li{padding:1.3rem 1.3rem 1.4rem}
+.how .lab{color:var(--blue)}
+.how h3{font:600 1.15rem/1.25 var(--wide);margin:.6rem 0 .5rem}
+.how p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1.2rem;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;background:rgba(255,255,255,.5);transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.dl{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+@media (max-width:900px){.cells{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}}
+@media (max-width:520px){.cells{grid-template-columns:1fr}}
+</style>
+<section class="skills" id="skills" data-shape="3">
+  <div class="skills__in">
+    <h2>Skills and how I work</h2>
+    <div class="cells">
+      <div class="cell glass"><h3 class="lab">Code</h3><p>JavaScript, Python, Java, PHP, C++, SQL, HTML, CSS, React, Flask</p></div>
+      <div class="cell glass"><h3 class="lab">Tools</h3><p>Power BI, MATLAB, VS Code, Git, MySQL, Postman, Alibaba Cloud</p></div>
+      <div class="cell glass art"><h3 class="lab">Design and media</h3><p>Photoshop, Premiere Pro, Canva, CapCut, Sony Vegas, Excel</p></div>
+      <div class="cell glass"><h3 class="lab">Languages</h3><p>Malay (native), English (fluent), Japanese (conversational)</p></div>
+    </div>
+    <ol class="how">
+      <li class="glass"><span class="lab">Step 01</span><h3>Take it apart</h3><p>I break the business problem into its parts and find what really needs solving before anything gets designed.</p></li>
+      <li class="glass"><span class="lab">Step 02</span><h3>Give it character</h3><p>I shape how it looks and feels, so people trust it and want to use it. This is where the artist comes in.</p></li>
+      <li class="glass"><span class="lab">Step 03</span><h3>Make it hold up</h3><p>I make sure the architecture is solid: the APIs, the data and the payments, so it works on a busy day.</p></li>
+    </ol>
+    <div class="dl">
+      <a class="btn lab" href="assets/pdf/CV.pdf" download="Yusuf_Al-Qardhawi_CV.pdf">Download CV ↓</a>
+      <a class="btn lab" href="https://www.linkedin.com/in/newqar" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects{padding:10vh var(--pad) 12vh;scroll-margin-top:4.5rem}
+.projects__in{max-width:1120px;margin:0 auto}
+.projects__head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.projects__head h2{font:600 clamp(1.9rem,3.6vw,2.8rem)/1.05 var(--wide);letter-spacing:-.02em;margin:0}
+.projects__head p{margin:0;color:var(--muted);max-width:28rem}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.pcard{display:flex;flex-direction:column;overflow:hidden;padding:0;scroll-margin-top:6rem}
+.pmedia{aspect-ratio:16/10;overflow:hidden;background:#1b1b1d}
+.pmedia img{width:100%;height:100%;object-fit:cover}
+.pmedia.fit img{object-fit:contain}
+.plan{color:#fff;background-color:var(--blue);background-image:linear-gradient(rgba(255,255,255,.17) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.17) 1px,transparent 1px);background-size:32px 32px;display:grid;place-items:center;padding:8%}
+.plan svg{width:100%;height:auto;overflow:visible}
+.plan svg text{font-family:"Space Mono",monospace;font-size:15px;fill:#fff}
+.plan svg .big{font-family:"Unbounded",sans-serif;font-weight:800}
+.pbody{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.pbody .lab{color:var(--blue)}
+.pbody h3{font:600 1.1rem/1.3 var(--sans);margin:0}
+.pbody p{margin:0;font-size:.95rem;color:var(--muted)}
+.pbody a{margin-top:auto;padding-top:.7rem;align-self:flex-start;text-decoration:none;border-bottom:2px dotted var(--ink);padding-bottom:.15rem}
+.pbody .client{margin-top:auto;padding-top:.7rem;color:var(--muted)}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="projects" id="projects" data-shape="4">
+  <div class="projects__in">
+    <div class="projects__head">
+      <h2>Projects</h2>
+      <p>A few things I've built, written and designed along the way.</p>
+    </div>
+    <ul class="pgrid">
+      <li class="pcard glass" id="p1">
+        <div class="pmedia plan"><svg viewBox="0 0 760 300" role="img" aria-label="Diagram: Kiplework connects HR, payroll and an e-wallet for staff"><g fill="none" stroke="#fff" stroke-width="3"><rect x="20" y="40" width="200" height="90" rx="10"/><rect x="20" y="170" width="200" height="90" rx="10"/><rect x="290" y="95" width="180" height="110" rx="14"/><rect x="540" y="40" width="200" height="90" rx="10"/><rect x="540" y="170" width="200" height="90" rx="10"/><path d="M220 85h40v65h30M220 215h40v-65M470 150h40v-65h30M510 150v65h30" stroke-dasharray="8 8"/></g><text x="40" y="92" style="font-size:22px">HR</text><text x="40" y="222" style="font-size:22px">PAYROLL</text><text x="560" y="92" style="font-size:22px">E-WALLET</text><text x="560" y="222" style="font-size:22px">STAFF APP</text><text class="big" x="380" y="160" text-anchor="middle" style="font-size:24px">KIPLEWORK</text></svg></div>
+        <div class="pbody"><span class="lab">Product · Fintech</span><h3>Kiplework</h3><p>An HR platform with a built-in e-wallet. I'm its product owner at Kiple.</p><span class="client lab">Client work</span></div>
+      </li>
+      <li class="pcard glass" id="p2">
+        <div class="pmedia plan"><svg viewBox="0 0 760 300" role="img" aria-label="Diagram: business signals go into AI, which suggests opportunities"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="110" cy="150" r="80"/><circle cx="380" cy="150" r="95"/><circle cx="650" cy="150" r="80"/><path d="M190 150h95M475 150h95" stroke-dasharray="8 8"/></g><text x="110" y="157" text-anchor="middle" style="font-size:22px">SIGNALS</text><text class="big" x="380" y="166" text-anchor="middle" style="font-size:44px">AI</text><text x="650" y="157" text-anchor="middle" style="font-size:22px">IDEAS</text></svg></div>
+        <div class="pbody"><span class="lab">AI · Hackathon</span><h3>FlowHub</h3><p>Helps businesses spot new opportunities. Built with Azim; Google hackathon grand finalist, 2026.</p><a class="lab" href="https://github.com/azmfrsdev/flowhub" target="_blank" rel="noopener">See the code ↗</a></div>
+      </li>
+      <li class="pcard glass" id="p3">
+        <div class="pmedia"><img src="assets/img/design-large.webp" alt="A collage of posters and event graphics designed by Awi" loading="lazy" width="1080" height="1080"></div>
+        <div class="pbody"><span class="lab">Art · Design</span><h3>Design work</h3><p>Posters, videos and event media from my freelance work since 2018.</p><a class="lab" href="https://www.canva.com/design/DAGN1v_Amdo/yCgaQbrSfXwrzU-m0V85uQ/edit?utm_content=DAGN1v_Amdo&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener">Open portfolio ↗</a></div>
+      </li>
+      <li class="pcard glass" id="p4">
+        <div class="pmedia fit"><img src="assets/img/uniawi1-large.webp" alt="Cover of the book Uni Awi: Final Year Project Disaster" loading="lazy" width="1333" height="1333"></div>
+        <div class="pbody"><span class="lab">Book</span><h3>Uni Awi: Final Year Project Disaster</h3><p>My own book about the chaos of a final year project, written and designed by me.</p><a class="lab" href="assets/img/UniAwi1.pdf" target="_blank" rel="noopener">Read the book ↗</a></div>
+      </li>
+      <li class="pcard glass" id="p5">
+        <div class="pmedia fit"><img src="assets/img/indoornav-large.webp" alt="Poster for the indoor navigation system" loading="lazy" width="1400" height="1400"></div>
+        <div class="pbody"><span class="lab">Web · Maps</span><h3>Indoor navigation system</h3><p>A web map that guides people around a campus building.</p><a class="lab" href="https://newqar.github.io/MapKPPIM/" target="_blank" rel="noopener">Try the demo ↗</a></div>
+      </li>
+      <li class="pcard glass" id="p6">
+        <div class="pmedia plan"><svg viewBox="0 0 760 300" role="img" aria-label="Diagram: a leaf photo goes into a model that sorts it into healthy or diseased"><g fill="none" stroke="#fff" stroke-width="3"><path d="M80 210c0-90 60-140 140-150-10 90-60 150-140 150zM80 210l120-130"/><rect x="300" y="90" width="160" height="120" rx="14"/><rect x="560" y="40" width="180" height="80" rx="10"/><rect x="560" y="180" width="180" height="80" rx="10"/><path d="M240 150h55M460 150h50v-70h45M510 150v70h45" stroke-dasharray="8 8"/></g><text class="big" x="380" y="160" text-anchor="middle" style="font-size:26px">MODEL</text><text x="580" y="88" style="font-size:22px">HEALTHY</text><text x="580" y="228" style="font-size:22px">DISEASED</text></svg></div>
+        <div class="pbody"><span class="lab">Machine learning</span><h3>Tomato leaf disease classifier</h3><p>An image model that tells healthy tomato leaves from diseased ones.</p><a class="lab" href="https://github.com/NewQar/Tomato-Leaf-Disease-Classification" target="_blank" rel="noopener">See the code ↗</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<style>
+/* story visuals on cards + player */
+.k-tech{--sbg:#3550E8;--acc:#FFE27A}.k-art{--sbg:#C8352A;--acc:#FFE27A}.k-edu{--sbg:#2A2F48;--acc:#86E3C7}
+.cv,.player__stage{background-color:var(--sbg);background-image:linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);background-size:40px 40px}
+.cv{position:relative;display:block;width:100%;aspect-ratio:2/1;border:0;padding:0;margin:0 0 1.1rem;border-radius:14px;overflow:hidden;cursor:pointer}
+.cv__play{position:absolute;left:.8rem;bottom:.8rem;display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.94);color:var(--ink);border-radius:999px;padding:.45rem .85rem .45rem .7rem;transition:background .2s,color .2s}
+.cv__play svg{width:11px;height:11px}
+.cv__play span{opacity:.6}
+.cv:hover .cv__play,.cv:focus-visible .cv__play{background:var(--ink);color:#fff}
+@media (max-width:520px){.cv{aspect-ratio:16/9}.cv__play{left:.5rem;bottom:.5rem;padding:.3rem .6rem;font-size:.7rem}}
+html.noscroll{overflow:hidden}
+.player{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:clamp(.5rem,3vw,2rem);background:rgba(20,22,32,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;transition:opacity .25s}
+.player[hidden]{display:none}.player.open{opacity:1}
+.player__box{width:min(1000px,100%);max-height:100%;overflow:auto;background:var(--bg);border-radius:22px;padding:clamp(.9rem,2vw,1.3rem);display:grid;gap:.9rem;box-shadow:0 30px 80px rgba(10,12,30,.35)}
+.player__head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.player__kicker{color:var(--muted);margin:0}
+.player__head h2{font:600 clamp(1.15rem,2.4vw,1.6rem)/1.25 var(--sans);margin:.25rem 0 0}
+.pbtn{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.pbtn:hover{background:var(--ink);color:#fff}.pbtn svg{width:16px;height:16px}
+.pbtn--main{width:52px;height:52px;background:var(--ink);color:#fff}
+.player__bars{display:flex;gap:6px}.player__bars i{flex:1;height:4px;background:rgba(48,48,50,.18);border-radius:2px;overflow:hidden}.player__bars b{display:block;height:100%;width:0;background:var(--ink)}
+.player__stage{aspect-ratio:16/9;border-radius:14px;overflow:hidden}
+.player__cap{font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.45;margin:0;min-height:2.9em;max-width:62ch}
+.player__ctl{display:flex;align-items:center;gap:.6rem}
+.player__count{margin-left:auto;color:var(--muted)}
+</style>
+<style>
+.contact{min-height:100vh;padding:14vh var(--pad) 9rem;display:grid;align-content:center;justify-items:center;text-align:center}
+.contact p{margin:0 0 1rem;color:var(--muted)}
+.contact__big{font:800 clamp(2.8rem,11vw,10rem)/1 var(--wide);letter-spacing:-.03em;text-decoration:none;display:block;transition:color .25s}
+.contact__big:hover{color:var(--blue)}
+.contact__mail{font-size:clamp(1.05rem,2.4vw,1.4rem);margin-top:1.4rem;border-bottom:2px dotted var(--ink);text-decoration:none;padding-bottom:.2rem;word-break:break-all}
+.contact__links{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;list-style:none;margin:2.4rem 0 0;padding:0}
+.contact__links .btn{margin:0}
+.contact__foot{margin-top:4rem;display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;color:var(--muted)}
+</style>
+<section class="contact" id="contact" data-shape="5" data-veil="0">
+  <p class="lab">Got a project, a role or a question?</p>
+  <a class="contact__big" href="mailto:yusufalqardhawi@gmail.com">LET'S TALK</a>
+  <a class="contact__mail" href="mailto:yusufalqardhawi@gmail.com">yusufalqardhawi@gmail.com</a>
+  <ul class="contact__links">
+    <li><a class="btn lab" href="https://api.whatsapp.com/send?phone=60143778501&amp;text=Hey%20Awi!" target="_blank" rel="noopener">WhatsApp +60 14-377 8501</a></li>
+    <li><a class="btn lab" href="https://www.linkedin.com/in/newqar" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a class="btn lab" href="https://github.com/NewQar" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a class="btn lab" href="https://www.instagram.com/newqardhawi" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+  <div class="contact__foot lab"><span>© <span id="yr">2026</span> Yusuf Al-Qardhawi bin Mohd Zaki</span><span lang="ja">よろしくお願いします</span></div>
+</section>
+</main>
+<div class="player" id="player" role="dialog" aria-modal="true" aria-labelledby="plTitle" hidden>
+  <div class="player__box">
+    <div class="player__head">
+      <div><p class="player__kicker lab"></p><h2 id="plTitle"></h2></div>
+      <button class="pbtn" type="button" data-act="close" aria-label="Close the story"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <div class="player__bars" aria-hidden="true"></div>
+    <div class="player__stage"></div>
+    <p class="player__cap" aria-live="polite"></p>
+    <div class="player__ctl">
+      <button class="pbtn" type="button" data-act="prev" aria-label="Previous scene"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h2v12H3zM14 2L6 8l8 6z" fill="currentColor"/></svg></button>
+      <button class="pbtn pbtn--main" type="button" data-act="play" aria-label="Pause"></button>
+      <button class="pbtn" type="button" data-act="next" aria-label="Next scene"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2h2v12h-2zM2 2l8 6-8 6z" fill="currentColor"/></svg></button>
+      <button class="pbtn" type="button" data-act="replay" aria-label="Replay from the start"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.5M3 2v3h3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      <span class="player__count lab"></span>
+    </div>
+  </div>
+</div>
+<script src="assets/stories.js"></script>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+// Section menu
+const btn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+const setMenu = open => { btn.setAttribute('aria-expanded', open); menu.classList.toggle('open', open); };
+btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { setMenu(false); btn.focus(); } });
+document.addEventListener('click', e => { if (!e.target.closest('.chrome')) setMenu(false); });
+// Big JOURNEY word slides with scroll
+const mq = document.querySelector('.marquee'), word = document.querySelector('.marquee__word');
+let ticking = false;
+function slide() {
+  const r = mq.getBoundingClientRect(), span = r.height - innerHeight;
+  const p = Math.min(1, Math.max(0, -r.top / span));
+  const travel = word.scrollWidth + innerWidth * 0.3;
+  word.style.transform = `translateX(${innerWidth * 0.3 - p * travel * 0.85}px)`;
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(slide); } }, { passive: true });
+addEventListener('resize', slide); slide();
+// Which shape the object should take: the section under the middle of the screen
+// and whether the background is blurred (everything after the first screen, except the JOURNEY word and contact)
+window.__shape = 0;
+const veil = document.getElementById('veil');
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  window.__shape = +e.target.dataset.shape;
+  veil.classList.toggle('on', e.target.dataset.veil !== '0');
+}), { rootMargin: '-50% 0px -50% 0px' });
+document.querySelectorAll('[data-shape]').forEach(s => io.observe(s));
+</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('stage');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+catch (e) { canvas.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 50);
+camera.position.set(0, 0.35, 5.2);
+camera.lookAt(0, 0, 0);
+const pm = new THREE.PMREMGenerator(renderer);
+scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+[[0xff9ad5, -3, 1, 2], [0xa8ffc4, 3, -0.5, 2], [0x8fa4ff, 0, 3, 1], [0xfff0a0, 0, -2, 3]].forEach(([c, x, y, z]) => {
+  const l = new THREE.PointLight(c, 18, 12); l.position.set(x, y, z); scene.add(l);
+});
+
+// One thin disc per slice. A morph target turns its round edge into a rounded square.
+const N = 56, H = 2.5, sliceH = 0.026;
+const geo = new THREE.CylinderGeometry(1, 1, sliceH, 72, 1, false);
+const sq = geo.attributes.position.clone();
+for (let i = 0; i < sq.count; i++) {
+  const x = sq.getX(i), z = sq.getZ(i), len = Math.hypot(x, z);
+  if (len < 1e-4) continue;
+  const a = Math.atan2(z, x), n = 7;
+  const r = 0.9 / Math.pow(Math.pow(Math.abs(Math.cos(a)), n) + Math.pow(Math.abs(Math.sin(a)), n), 1 / n);
+  sq.setXYZ(i, Math.cos(a) * r * len, sq.getY(i), Math.sin(a) * r * len);
+}
+const tmp = new THREE.BufferGeometry(); tmp.setAttribute('position', sq); tmp.setIndex(geo.index); tmp.computeVertexNormals();
+geo.morphAttributes.position = [sq];
+geo.morphAttributes.normal = [tmp.attributes.normal];
+
+const mat = new THREE.MeshPhysicalMaterial({
+  color: 0xf6f6fa, roughness: 0.2, metalness: 0.15, clearcoat: 0.7, clearcoatRoughness: 0.2,
+  iridescence: 1, iridescenceIOR: 1.45, iridescenceThicknessRange: [180, 820], envMapIntensity: 1.15
+});
+const group = new THREE.Group(); scene.add(group);
+const slices = [];
+for (let i = 0; i < N; i++) {
+  const m = new THREE.Mesh(geo, mat);
+  m.morphTargetInfluences = [0];
+  group.add(m);
+  slices.push({ m, r: 0.01, s: 0, tw: 0, y: 0, tilt: 0 });
+}
+
+// The four shapes, each a rule for every slice (t goes 0 at the bottom to 1 at the top)
+const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const shapes = [
+  { // 0 orb: the idea
+    pos: -1.75, x: 0, scale: 1.25, slice: (t, i) => ({ r: 0.04 + 0.98 * Math.sqrt(Math.max(0, 1 - (2 * t - 1) ** 2)), s: 0, tw: 0, gap: 1, tilt: 0 }) },
+  { // 1 tower: the architecture
+    pos: -0.45, x: 0, scale: 0.9, slice: (t, i) => {
+      const r = t < 0.5 ? 0.62 : t < 0.74 ? 0.5 : t < 0.9 ? 0.37 : 0.37 - ss(0.9, 1, t) * 0.3;
+      return { r, s: 1, tw: t * 1.6, gap: 1, tilt: 0 };
+    } },
+  { // 2 vase: the art
+    pos: 0.05, x: 0, scale: 0.95, slice: (t, i) => ({ r: 0.22 + 0.42 * Math.sin(Math.PI * t * 0.95) ** 2 + 0.16 * Math.sin(Math.PI * t * 3.2 + 0.6) ** 2, s: 0, tw: Math.sin(t * Math.PI) * 0.9, gap: 1.12, tilt: 0 }) },
+  { // 3 dissected: everything pulled apart
+    pos: 0, x: 0, scale: 0.85, slice: (t, i) => ({ r: 0.3 + 0.55 * Math.sqrt(Math.max(0, 1 - (2 * t - 1) ** 2)), s: 0.5, tw: i * 0.11, gap: 1.75, tilt: Math.sin(i * 0.55) * 0.32 }) }
+];
+// 4: projects. The vase steps aside and peeks in from the right edge. 5: contact. The orb hangs from the top.
+shapes[4] = { ...shapes[2], pos: 0, x: 2.6, scale: 0.6, m: { x: 1.2, scale: 0.55 } };
+// tall phone screens: keep the object clear of the text
+shapes[0].m = { pos: -2.35, scale: 1.15 };
+shapes[1].m = { pos: -1.25, scale: 0.75 };
+shapes[2].m = { pos: 0.75, scale: 0.62 };
+shapes[5] = { ...shapes[0], pos: 2.05, x: 0, scale: 0.85 };
+
+let gX = 0, gPos = shapes[0].pos, gScale = 1, spin = 0, px = 0, py = 0, tx = 0, ty = 0;
+addEventListener('pointermove', e => { tx = e.clientX / innerWidth - 0.5; ty = e.clientY / innerHeight - 0.5; }, { passive: true });
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+  // keep the object inside narrow phone screens
+  camera.position.z = w / h < 0.8 ? 5.2 / Math.max(0.5, (w / h) / 0.8) * 0.8 : 5.2;
+}
+addEventListener('resize', resize); resize();
+
+const clock = new THREE.Clock();
+function frame() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const k = still ? 1 : 1 - Math.exp(-dt * 3.2);
+  const base = shapes[window.__shape] || shapes[0], phone = camera.aspect < 0.8;
+  const S = phone && base.m ? { ...base, ...base.m } : base;
+  for (let i = 0; i < N; i++) {
+    const t = i / (N - 1), o = S.slice(t, i), c = slices[i];
+    c.r += (o.r - c.r) * k; c.s += (o.s - c.s) * k; c.tw += (o.tw - c.tw) * k; c.tilt += (o.tilt - c.tilt) * k;
+    c.y += ((t - 0.5) * H * o.gap - c.y) * k;
+    c.m.scale.set(Math.max(c.r, 0.001), 1, Math.max(c.r, 0.001));
+    c.m.position.y = c.y; c.m.rotation.y = c.tw; c.m.rotation.z = c.tilt;
+    c.m.morphTargetInfluences[0] = c.s;
+  }
+  gPos += (S.pos - gPos) * k; gX += ((S.x || 0) * (phone ? 1 : Math.min(1, camera.aspect / 1.4)) - gX) * k; gScale += (S.scale - gScale) * k;
+  px += (tx - px) * 0.05; py += (ty - py) * 0.05;
+  if (!still) spin += dt * 0.18;
+  group.position.set(gX, gPos, 0); group.scale.setScalar(gScale);
+  group.rotation.set(0.12 + py * 0.25, spin + px * 0.6, 0);
+  renderer.render(scene, camera);
+  if (!still) requestAnimationFrame(frame);
+}
+if (still) { addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true }); frame(); }
+else requestAnimationFrame(frame);
+</script>
 </body>
-
 </html>
